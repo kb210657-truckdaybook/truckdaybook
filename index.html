@@ -7,6 +7,15 @@
   <title>TruckDaybook | Das digitale Fahrtenbuch für LKW-Fahrer</title>
   <link rel="icon" type="image/png" href="truckdaybook-logo.png">
   <link rel="stylesheet" href="style.css">
+  <script>
+    // Sprachwahl merken: nur beim ersten Besuch nach Browser-Sprache weiterleiten
+    (function () {
+      var pick = localStorage.getItem('td-lang');
+      if (pick === 'en') { location.replace('index.en.html'); return; }
+      if (!pick && !(navigator.language || '').toLowerCase().startsWith('de'))
+        location.replace('index.en.html');
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -22,6 +31,7 @@
         <a href="#faq">FAQ</a>
         <a href="#community">Kontakt</a>
         <a href="mailto:info@truckdaybook.de">Kontakt</a>
+        <span class="lang-switch"><a href="index.html" class="active">DE</a> | <a href="index.en.html" onclick="localStorage.setItem('td-lang','en')">EN</a></span>
       </nav>
       <a href="#download" class="btn btn-sm">Jetzt starten</a>
     </div>

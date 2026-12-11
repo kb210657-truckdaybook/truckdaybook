@@ -84,6 +84,18 @@ img { max-width: 100%; }
 
 .main-nav a:hover { color: var(--accent); }
 
+/* Sprachwähler */
+.lang-switch {
+  color: #64748B;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.lang-switch a { font-size: 0.85rem; }
+
+.lang-switch a.active { color: var(--accent); }
+
 /* Buttons */
 .btn {
   display: inline-flex;
