@@ -11,10 +11,10 @@
     // Sprachlogik: explizite EN-Wahl hat Vorrang; ohne Wahl -> nicht-de Browser auf EN
     (function () {
       var pick = localStorage.getItem('td-lang');
-      if (pick === 'en') { location.replace('index.en.html?v=2'); return; }
+      if (pick === 'en') { location.replace('en.html'); return; }
       localStorage.setItem('td-lang', 'de');
       if (!pick && !(navigator.language || '').toLowerCase().startsWith('de'))
-        location.replace('index.en.html?v=2');
+        location.replace('en.html');
     })();
   </script>
 </head>
@@ -32,7 +32,7 @@
         <a href="#faq">FAQ</a>
         <a href="#community">Kontakt</a>
         <a href="mailto:info@truckdaybook.de">Kontakt</a>
-        <span class="lang-switch"><a href="index.html" class="active">DE</a> | <a href="index.en.html?v=2" onclick="localStorage.setItem('td-lang','en')">EN</a></span>
+        <span class="lang-switch"><a href="index.html" class="active">DE</a> | <a href="en.html" onclick="localStorage.setItem('td-lang','en')">EN</a></span>
       </nav>
       <a href="#download" class="btn btn-sm">Jetzt starten</a>
     </div>
