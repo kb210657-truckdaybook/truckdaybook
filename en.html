@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="truckdaybook-logo.png">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Wer die EN-Seite aufruft, will Englisch: Wahl speichern, nie zurückleiten
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
     localStorage.setItem('td-lang', 'en');
   </script>
 </head>
@@ -27,7 +27,7 @@
         <a href="#faq">FAQ</a>
         <a href="#community">Contact</a>
         <a href="mailto:info@truckdaybook.de">Contact</a>
-        <span class="lang-switch"><a href="index.html" onclick="localStorage.setItem('td-lang','de')">DE</a> | <a href="en.html" class="active">EN</a></span>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en" selected>English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl">Nederlands</option><option value="pl.html" data-lang="pl">Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk">Українська</option><option value="ro.html" data-lang="ro">Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu">Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv">Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
       </nav>
       <a href="#download" class="btn btn-sm">Get started</a>
     </div>
@@ -59,21 +59,11 @@
     <span class="kicker">What the app is for</span>
     <h2>Our <span class="accent">goals</span></h2>
 
-    <div class="ziel-lead">
-      Giving truck drivers a digital logbook that lets them
-      <strong>check and prove their own driving, working and rest times</strong> —
-      without anyone monitoring them. The app is a control tool
-      <strong>of the driver, for the driver</strong> — it deliberately does not replace
-      the tachograph and is not monitoring software for the employer.
-    </div>
+    <div class="ziel-lead">Giving truck drivers a digital logbook that lets them <strong>check and prove their own driving, working and rest times</strong> — without anyone monitoring them. The app is a control tool <strong>of the driver, for the driver</strong> — it deliberately does not replace the tachograph and is not monitoring software for the employer.</div>
 
     <div class="ziel-community">
       <h3>Every user is part of the <span class="accent">community</span></h3>
-      <p>TruckDaybook is not built by a corporation for "the market", but
-      by a long-haul driver together with the people who use the app every day.
-      Bug reports and real-world requests reach the developer directly via the
-      Telegram community — discussed openly so one answer helps everyone —
-      and land in the next update.</p>
+      <p>TruckDaybook is not built by a corporation for “the market”, but by a long-haul driver together with the people who use the app every day. Bug reports and real-world requests reach the developer directly via the Telegram community — discussed openly so one answer helps everyone — and land in the next update.</p>
       <p class="ziel-kurz">In short: users aren't customers, they're co-developers.</p>
     </div>
 
@@ -207,7 +197,7 @@
 
   <section class="trust">
     <div class="trust-inner">
-      <blockquote>"More time for what really matters – the road."</blockquote>
+      <blockquote>“More time for what really matters – the road.”</blockquote>
       <div class="trust-cards">
         <div class="trust-card">
           <span class="trust-icon">∞</span>
@@ -270,7 +260,7 @@
       </details>
       <details>
         <summary>How does the app detect trips without a tachograph connection?</summary>
-        <p>Automatically via GPS – you don't have to log anything manually. When you set off, the app speaks up (notification + prompt); one tap on "Start driving" is enough. Traffic-light stops and short jams don't interrupt the trip – deliberately, because the tachograph switches after one minute while your workday feels different. Short moves on company premises or without GPS you record with a tap. TruckDaybook is deliberately not a second-accurate tachograph recording, but a digital logbook with driving-time control.</p>
+        <p>Automatically via GPS – you don't have to log anything manually. When you set off, the app speaks up (notification + prompt); one tap on “Start driving” is enough. Traffic-light stops and short jams don't interrupt the trip – deliberately, because the tachograph switches after one minute while your workday feels different. Short moves on company premises or without GPS you record with a tap. TruckDaybook is deliberately not a second-accurate tachograph recording, but a digital logbook with driving-time control.</p>
       </details>
       <details>
         <summary>My driver card already stores the times – why the app?</summary>
@@ -315,7 +305,7 @@
       <a href="datenschutz.html">Privacy policy (DE)</a>
       <a href="mailto:info@truckdaybook.de">Contact</a>
     </div>
-    <p class="copyright">&copy; 2026 TruckDaybook. All rights reserved.</p>
+    <p class="copyright">© 2026 TruckDaybook. All rights reserved.</p>
   </footer>
 </body>
 </html>

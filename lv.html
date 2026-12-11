@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="lv" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruckDaybook – Digitālais braucienu žurnāls kravas auto šoferiem. Fiksējiet braukšanu, darbu, gatavību un pārtraukumus ar vienu pieskārienu. Nolasiet vadītāja karti (.ddd, USB vai Bluetooth lasītājs), pārbaudiet pārkāpumus ar iemesliem – pilnībā bezsaistē un bez maksas Google Play.">
+  <title>TruckDaybook | Digitālais braucienu žurnāls kravas auto šoferiem</title>
+  <link rel="icon" type="image/png" href="truckdaybook-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
+    localStorage.setItem('td-lang', 'lv');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="truckdaybook_logo.png" alt="TruckDaybook Logo" class="brand-logo">
+        <span class="brand-name">Truck<span class="accent">Daybook</span></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#funktionen">Funkcijas</a>
+        <a href="#screenshots">Kā tas izskatās</a>
+        <a href="#ziele">Mērķi</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community">Kontakts</a>
+        <a href="mailto:info@truckdaybook.de">Kontakts</a>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en">English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl">Nederlands</option><option value="pl.html" data-lang="pl">Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk">Українська</option><option value="ro.html" data-lang="ro">Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu">Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv" selected>Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
+      </nav>
+      <a href="#download" class="btn btn-sm">Sākt</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="kicker">Digitālais braucienu žurnāls kravas auto šoferiem</span>
+        <h1>Jūsu braucieni.<br>Jūsu <span class="accent">Daybook.</span></h1>
+        <p class="hero-sub">Braukšana, darbs, gatavība, pārtraukums – viens pieskāriens papīru vietā. GPS atpazīst braucienus automātiski, atskaites eksportējat kā PDF – viss pilnībā bezsaistē telefonā.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn" target="_blank" rel="noopener">Lejupielādēt Google Play</a>
+          <a href="#demo" class="btn btn-outline">Izmēģināt</a>
+        </div>
+        <ul class="hero-badges">
+          <li>∞ Bezmaksas uz mūžu</li>
+          <li>🔒 Dati paliek telefonā</li>
+          <li>📱 Strādā bezsaistē</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="hero-truck.png" alt="Kravas auto saulrietā ar TruckDaybook lietotni viedtālrunī">
+      </div>
+    </div>
+  </section>
+
+  <section id="ziele" class="section">
+    <span class="kicker">Kam lietotne paredzēta</span>
+    <h2>Mūsu <span class="accent">mērķi</span></h2>
+
+    <div class="ziel-lead">Dot kravas auto šoferim digitālo žurnālu, ar kuru viņš <strong>pats kontrolē un pierāda</strong> savus braukšanas, darba un atpūtas laikus — nevienam viņu neuzraugot. Lietotne ir kontroles rīks <strong>šoferim no šofera</strong> — tā apzināti neaizstāj tahogrāfu un nav darba devēja kontroles programmatūra.</div>
+
+    <div class="ziel-community">
+      <h3>Katrs lietotājs ir daļa no <span class="accent">kopienas</span></h3>
+      <p>TruckDaybook neveido koncerns „tirgum“, bet kravas šoferis kopā ar tiem, kas lietotni lieto ikdienā. Kļūdu ziņojumi un vēlmes no prakses caur Telegram kopienas nonāk tieši pie izstrādātāja — tiek apspriestas publiski, lai viena atbilde palīdzētu visiem — un nonāk nākamajā atjauninājumā.</p>
+      <p class="ziel-kurz">Īsi: lietotāji nav klienti, bet līdzstrādnieki.</p>
+    </div>
+
+    <div class="ziele-liste">
+      <div class="ziel">
+        <div class="ziel-nr">1</div>
+        <div><h4>Fiksē, ne raksti</h4>
+          <p>Darba dienu, aktivitātes (braukšana/darbs/gatavība/pārtraukums), atvaļinājumu/slimību un notikumus ar vienu pieskārienu — ar automātisku braukšanas atpazīšanu caur GPS, lai neko neaizmirstu.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">2</div>
+        <div><h4>Novērst pārkāpumus, pirms tie notiek</h4>
+          <p>Reāllaika ES braukšanas un atpūtas laiku (Reg. 561/2006) uzraudzība ar brīdinājumiem — atlikušais braukšanas laiks, nākamais pārtraukums, kompensācijas. Braucot parāda tikai to svarīgāko un lielu, bez novēršanās.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">3</div>
+        <div><h4>Aizstāt papīru, atbrīvot darbu</h4>
+          <p>Dienas, nedēļas un mēneša atskaites PDF, stundu uzskaites ar piemaksām, dienas naudas, kravas pavadzīme (CMR), degvielas žurnāls, nedēļas atpūtas plānotājs — šofera biroja darbs vienā lietotnē.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">4</div>
+        <div><h4>Godīgums pret vadītāja karti</h4>
+          <p>Nolasīt vadītāja karti caur .ddd failu, USB vai Bluetooth lasītāju un salīdzināt ar savu žurnālu — ar pārkāpumu analīzi ar iemesliem. Šoferis redz atšķirības pirms inspektora.</p></div>
+      </div>
+    </div>
+
+    <div class="ziele-cols">
+      <div>
+        <h3>Par ko mēs stāvam</h3>
+        <ul>
+          <li><b>Datu suverenitāte:</b> visi dati paliek ierīcē — bez konta, bez mākoņa, bez servera</li>
+          <li><b>Bezsaistes-first:</b> darbojas pilnībā bez tīkla</li>
+          <li><b>Neatkarība no darba devēja:</b> darbojas jebkurā auto, jebkurā firmā, bez firmas aparatūras</li>
+          <li><b>Šofera valoda:</b> pilnībā tulkota 16 valodās (DE/EN/FR/NL/PL/ES/IT/RU/UK/RO/BG/HU/CS/LT/LV/ET)</li>
+          <li><b>Zema sliekšņa:</b> bez maksas, bez abonementa — būvēja kravas šoferis šoferiem</li>
+        </ul>
+      </div>
+      <div class="anti">
+        <h3>Ko lietotne apzināti NEVĒLAS</h3>
+        <ul>
+          <li>Nav tahogrāfa aizstājējs / nav likuma prasīta uzskaite</li>
+          <li>Nav darba devēja paneļa / nav šoferu attālinātas uzraudzības</li>
+          <li>Nav kontu sistēmas, nav backend, nav datu monetizācijas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen" class="section">
+    <span class="kicker">Viss svarīgais vienā lietotnē</span>
+    <h2>Veidota <span class="accent">ikdienai kravas auto</span></h2>
+    <p class="section-sub">Izstrādāja šoferi šoferiem – ne biroja programmatūra, bet rīks ceļam.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="fahren_dark.png" alt="" class="card-icon">
+        <h3>Braucieni</h3>
+        <p>Automātiska braukšanas atpazīšana caur GPS, tahogrāfa un odometra rādījumi, saglabāti maršruti.</p>
+      </div>
+      <div class="card">
+        <img src="arbeiten_wrench_dark.png" alt="" class="card-icon">
+        <h3>Darba laiki</h3>
+        <p>Sāc un beidz darba dienu, fiksē braukšanu, darbu, gatavību un pārtraukumus ar vienu pieskārienu.</p>
+      </div>
+      <div class="card">
+        <img src="abfahrtskontrolle_clipboard_check_dark.png" alt="" class="card-icon">
+        <h3>Notikumi</h3>
+        <p>Atzīmē robežšķērsošanu, prāmi/vilcienu, iekraušanu, gaidīšanas laiku u.c. — ar valsti un nobraukumu, kā tahogrāfā.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Nedēļas lente</h3>
+        <p>Tava nedēļa kā tahogrāfa stila grafiskā lente — visas aktivitātes vienā mirklī.</p>
+      </div>
+      <div class="card">
+        <img src="berichte_file_lines_dark.png" alt="" class="card-icon">
+        <h3>Atskaites</h3>
+        <p>Maiņas, mēneša un ES atskaites tieši no taviem datiem — kopīgošanai vai drukai kā PDF.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Algas pārbaude</h3>
+        <p>Ievadi mēneša vērtības no algas zīmītes — lietotne pazīst minimālo algu un koplīgumus 16 darba devēja valstīs (tai skaitā DE, AT, PL, NL, FR, CZ, HU, RO, LT) un no braukšanas laikiem aprēķina tavu minimālo prasību.</p>
+      </div>
+      <div class="card">
+        <img src="bereitschaft_clock_dark.png" alt="" class="card-icon">
+        <h3>Braukšana un atpūta</h3>
+        <p>Atlikušais braukšanas laiks, atpūtas periodi un nakts darbs — ar norādēm uz kompensācijas atpūtu.</p>
+      </div>
+      <div class="card">
+        <img src="dashboard_house_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Pamata dati un termiņi</h3>
+        <p>Šoferi un auto izveido vienu reizi — ar atgādinājumiem par kartes, tahogrāfa un apskates termiņiem.</p>
+      </div>
+      <div class="card">
+        <img src="pause_mug_hot_dark.png" alt="" class="card-icon">
+        <h3>Lokāla rezerve</h3>
+        <p>Šifrēta rezerves kopija tieši ierīcē – tālruņa maiņai, pilnībā bez mākoņa.</p>
+      </div>
+      <div class="card">
+        <img src="auswertung_chart_column_dark.png" alt="" class="card-icon">
+        <h3>Vadītāja karte un pārkāpumi</h3>
+        <p>Kartes nolasīšana caur .ddd, USB (OTG) vai Bluetooth lasītāju. Pārkāpumi tiek rādīti ar iemesliem, kartes datus ar žurnālu salīdzini caur PDF.</p>
+      </div>
+      <div class="card">
+        <img src="mehr_ellipsis_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Tulks</h3>
+        <p>Tiešā tulkošana 16 valodās rampai, muitai un pārbaudēm: runā, īsi pārbaudi, ļauj izlasīt skaļi – pilnībā bezsaistē. Ar sarunu grāmatiņu: vairāk nekā 500 oficiālas pārbaudes frāzes (ECR) gatavas tulkotas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section section-dark">
+    <span class="kicker">Kā tas izskatās patiesībā</span>
+    <h2>Īsti ekrānuzņēmumi, <span class="accent">bez skaistinājuma</span></h2>
+    <p class="section-sub">Tieši no TruckDaybook Basis – to pašu redzēsi arī savā telefonā.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="screen-start.png" alt="TruckDaybook Start cilne ar darba dienas vadību, aktivitātēm un braukšanas laika flīzēm">
+        <figcaption>Start – sāc darba dienu, izvēlies aktivitāti, seko atpūtai.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-tag.png" alt="Diena cilne ar ikdienas rīkiem un dienas gaitu">
+        <figcaption>Diena – rīki, piezīmes un dienas gaita.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-alles.png" alt="Viss cilne ar papildfunkcijām kā degvielas plānotājs un auto maiņa">
+        <figcaption>Viss – papildfunkcijas no degvielas līdz auto maiņai.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <blockquote>„Vairāk laika tam, kas patiešām svarīgs – ceļam.“</blockquote>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <span class="trust-icon">∞</span>
+          <h3>Bezmaksas uz mūžu</h3>
+          <p>Bez abonementa, bez slēptām izmaksām, bez reklāmām – TruckDaybook paliek bezmaksas.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🔒</span>
+          <h3>Tavi dati paliek pie tevis</h3>
+          <p>Viss tiek glabāts lokāli telefonā – bez lietotāja konta.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🚛</span>
+          <h3>No šoferiem šoferiem</h3>
+          <p>Izstrādāts no prakses – būvējuši šoferi, uzlabots ar īstu profesionāļu atgriezenisko saiti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-light">
+    <span class="kicker">Bezmaksas Android</span>
+    <h2>Jau <span class="accent">Google Play Store</span></h2>
+    <p>TruckDaybook Basis ir oficiāli izlaista – lejupielādē bez maksas un dodies ceļā.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn-download" target="_blank" rel="noopener">🚛 Lejupielādēt Google Play <small>Android · Play Store</small></a>
+
+    <p class="notify">Jautājumi par lietotni?
+      <a href="mailto:info@truckdaybook.de?subject=Jaut%C4%81jums%20TruckDaybook" class="btn btn-notify">✉ Rakstiet mums</a>
+    </p>
+  </section>
+
+  <section id="demo" class="section section-dark demo">
+    <span class="kicker">Interaktīvs priekšskatījums</span>
+    <h2>Izmēģiniet lietotni <span class="accent">tiešraidē</span></h2>
+    <p class="section-sub">Izmēģiniet TruckDaybook Basis tieši pārlūkā – bez lejupielādes un reģistrācijas. (Demo pagaidām vāciski.)</p>
+    <div class="demo-frame">
+      <iframe src="app.html" title="TruckDaybook Basis – tiešā demo" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <span class="kicker">Bieži jautājumi</span>
+    <h2>Noder <span class="accent">zināt</span></h2>
+    <div class="faq-list">
+      <details>
+        <summary>Vai TruckDaybook kaut ko maksā?</summary>
+        <p>Nē – bezmaksas uz mūžu. Bez abonementa, bez slēptām izmaksām, bez reklāmām.</p>
+      </details>
+      <details>
+        <summary>Vai lietotne darbojas bez interneta?</summary>
+        <p>Jā, pilnībā. Visi dati tiek glabāti lokāli telefonā – ceļā savienojums nav vajadzīgs.</p>
+      </details>
+      <details>
+        <summary>Vai mani dati tiek augšupielādēti kaut kur?</summary>
+        <p>Nē. Tavi braucieni, laiki un pamata dati paliek izslēgt uz tavas ierīces. Nav lietotāja konta un servera.</p>
+      </details>
+      <details>
+        <summary>Vai lietotne aizstāj tahogrāfu?</summary>
+        <p>Nē – TruckDaybook neaizstāj likuma prasītās uzskaites. Tahogrāfs dokumentē auto, TruckDaybook dokumentē tevi kā šoferi: braukšanu, darbu, gatavību un pārtraukumu kā personīgo pierādījumu – ieskaitot laikus, kurus tahogrāfs neredz.</p>
+      </details>
+      <details>
+        <summary>Kā lietotne atpazīst braucienus bez savienojuma ar tahogrāfu?</summary>
+        <p>Automātiski caur GPS – nekas nav jāreģistrē manuāli. Kad tu aizbrauc, lietotne pati paziņo (paziņojums + norādes logs); pietiek ar pieskārienu „Sākt braukšanu“. Apstāšanās pie luksoforiem un īsi sastrēgumi braucienu nepārtrauc – apzināti, jo tahogrāfs pārslēdzas pēc minūtes, bet tava darba diena jūtas citādi. Īsus braucienus teritorijā vai bez GPS fiksē ar pieskārienu. TruckDaybook apzināti nav sekunžu precīzs tahogrāfa ieraksts, bet digitāls žurnāls ar braukšanas laika kontroli.</p>
+      </details>
+      <details>
+        <summary>Mana vadītāja karte jau saglabā laikus – kam vajadzīga lietotne?</summary>
+        <p>Vadītāja kartē ir tikai tahogrāfa braukšanas laiki. Kas tajā nav: tavs pilnais darba laiks ar iekraušanu/izkraušanu, gatavību un citām aktivitātēm. TruckDaybook no tā veido stundu uzskaites, dienas/nedēļas/mēneša atskaites PDF, dienas naudu un atvaļinājumu pārskatu un tavu braukšanas un atpūtas laiku ainu – noderīga algā, pārbaudēs vai strīdos.</p>
+      </details>
+      <details>
+        <summary>Vai lietotne pārbauda arī manu algu?</summary>
+        <p>Jā. Pamata dati → Mēneša vērtības ievadi apliekamo bruto no zīmītes – lietotne uzreiz aprēķina tavu faktisko stundas likmi. Atkarībā no darba devēja valsts pārbauda likumisko minimumu (piem. Vāciju ar vēsturiski pareizo mēneša tarifu) vai koplīgumu (piem. Austrijas ekspedīcijas KV, Nīderlandes CAO, Francijas CCN transports routiers) – kopā <b>16 darba devēja valstis</b>, katrai ar savām piemaksām, minimālās algas vēsturi, svētkiem, dienas naudām un atvaļinājumiem. Uzskaite rāda arī mērķa aprēķinu: ko tavai zīmītei no fiksētajām stundām minimāli vajadzēja saturēt – ar virsstundu sadalījumu un trūkumu eiro. Vienkāršota ticamības pārbaude, ne algas aprēķins – bet spēcīgs rīks zīmītes kontrolei.</p>
+      </details>
+      <details>
+        <summary>Kā nolasīt vadītāja karti ar lietotni?</summary>
+        <p>Trīs ceļi, atkarībā kas tev ir: vienkāršākais ir importēt <b>.ddd failu</b> (piem. no nolasīšanas aparāta servisā – bez maksas). Tieši telefonā darbojas ar jebkuru <b>USB karšu lasītāju</b> (CCID standarts, no ~15 €) plus OTG adapteris – vai bezvadu ar <b>Bluetooth lasītāju</b> kā Feitian bR301BLE (~70 €). Uzmanību: Feitian bR500 ir tīrs NFC lasītājs un vadītāja karti (kontaktčipa karti) nolasīt nevar. No kartes datiem lietotne rāda iespējamos pārkāpumus – katru ar iemeslu – un karti ar žurnālu salīdzina caur PDF.</p>
+      </details>
+      <details>
+        <summary>Vai lietotne var palīdzēt komunicēt pārbaudē ārzemēs?</summary>
+        <p>Jā. Iebūvētais <b>tulks</b> tulko tieši starp tavu valodu un vēl 15 – pilnībā bezsaistē ierīcē. Tu runā, īsi pārbaudi atpazīto tekstu (alternatīvas pieskārmes) un ļauj tulkojumu izlasīt; atpakaļtulkošanas rinda rāda, kā otra puse teikumu saprata. Tipiskām situācijām ir <b>sarunu grāmatiņa</b> ar vairāk nekā 500 gatavām frāzēm – tai skaitā oficiālo jautājumu un atbilžu krājumu, ko lieto paši Eiropas kontroles iestādes (ECR): reģistrācija pie vārtiem, iekraušana/izkraušana, ceļu pārbaude, bīstamās kravas, tahogrāfs, bojājums, degviela/maksas.</p>
+      </details>
+      <details>
+        <summary>Vai lietotne ir arī iOS?</summary>
+        <p>Pašlaik izstrādājam Android. iOS versija ir plānota – ja vēlies testēt iPhone, raksti uz <a href="mailto:info@truckdaybook.de">info@truckdaybook.de</a>, paziņosim, kad sāksies iOS testa kārta. Tikmēr lietotni vari izmēģināt arī pārlūkā – skat. <a href="#demo">Interaktīvs priekšskatījums</a> augstāk.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" class="section section-light">
+    <span class="kicker">Kontakts un atbalsts</span>
+    <h2>Tiešā <span class="accent">līnija uz mums</span></h2>
+    <p class="section-sub">Jautājumi, ierosinājumi vai problēmas? Vienkārši raksti mums – lasām katru vēstuli un atbildam personīgi.</p>
+    <div class="tester-cta">
+      <h3>TruckDaybook <span class="accent">Atbalsts</span></h3>
+      <p>Tieši no izstrādātāja – no šofera šoferim:</p>
+      <div class="tester-steps">
+        <a href="mailto:info@truckdaybook.de?subject=Jaut%C4%81jums%20TruckDaybook" class="btn">✉️ info@truckdaybook.de</a>
+      </div>
+      <p class="hint">Šoferu kopienu atradīsi tieši lietotnē.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="impressum.html">Juridiskā informācija (DE)</a>
+      <a href="datenschutz.html">Privātums (DE)</a>
+      <a href="mailto:info@truckdaybook.de">Kontakts</a>
+    </div>
+    <p class="copyright">© 2026 TruckDaybook. Visas tiesības aizsargātas.</p>
+  </footer>
+</body>
+</html>

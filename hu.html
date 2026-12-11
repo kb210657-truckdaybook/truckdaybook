@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="hu" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruckDaybook – Digitális útnapló kamionsofőröknek. Vezetés, munka, készenlét és szünet rögzítése egyetlen koppintással. Olvasd be a vezetői kártyádat (.ddd, USB- vagy Bluetooth-olvasó), ellenőrizd a szabálysértéseket indoklással – teljesen offline és ingyen a Google Playen.">
+  <title>TruckDaybook | Digitális útnapló kamionsofőröknek</title>
+  <link rel="icon" type="image/png" href="truckdaybook-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
+    localStorage.setItem('td-lang', 'hu');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="truckdaybook_logo.png" alt="TruckDaybook Logo" class="brand-logo">
+        <span class="brand-name">Truck<span class="accent">Daybook</span></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#funktionen">Funkciók</a>
+        <a href="#screenshots">Így néz ki</a>
+        <a href="#ziele">Célok</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community">Kapcsolat</a>
+        <a href="mailto:info@truckdaybook.de">Kapcsolat</a>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en">English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl">Nederlands</option><option value="pl.html" data-lang="pl">Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk">Українська</option><option value="ro.html" data-lang="ro">Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu" selected>Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv">Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
+      </nav>
+      <a href="#download" class="btn btn-sm">Kezdd el</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="kicker">Digitális útnapló kamionsofőröknek</span>
+        <h1>A te fuvarjaid.<br>A te <span class="accent">Daybookod.</span></h1>
+        <p class="hero-sub">Vezetés, munka, készenlét, szünet – egy koppintás a papírmunka helyett. A GPS automatikusan felismeri a túrákat, a jelentéseket PDF-ben exportálod – minden teljesen offline a telefonodon.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn" target="_blank" rel="noopener">Letöltés a Google Playről</a>
+          <a href="#demo" class="btn btn-outline">Élő teszt</a>
+        </div>
+        <ul class="hero-badges">
+          <li>∞ Örökké ingyenes</li>
+          <li>🔒 Az adatok a telefonon maradnak</li>
+          <li>📱 Offline is működik</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="hero-truck.png" alt="Kamion naplementében a TruckDaybook alkalmazással egy okostelefonon">
+      </div>
+    </div>
+  </section>
+
+  <section id="ziele" class="section">
+    <span class="kicker">Mire jó az alkalmazás</span>
+    <h2>Céljaink <span class="accent"></span></h2>
+
+    <div class="ziel-lead">A kamionsofőrnek egy digitális útnaplót adni, amellyel <strong>maga ellenőrzi és igazolja</strong> vezetési, munka- és pihenőidejét — anélkül, hogy bárki megfigyelné. Az alkalmazás a <strong>sofőrtől a sofőrnek</strong> szóló ellenőrző eszköz — szándékosan nem pótolja a tachográfot, és nem munkáltatói ellenőrző szoftver.</div>
+
+    <div class="ziel-community">
+      <h3>Minden felhasználó a <span class="accent">közösség része</span></h3>
+      <p>A TruckDaybookot nem egy vállalatcsoport építi „a piacra“, hanem egy kamionsofőr azokkal együtt, akik nap mint nap használják. A hibajelentések és a gyakorlatból jövő kérések a Telegram-közösségen keresztül közvetlenül a fejlesztőhöz jutnak — nyilvánosan kerülnek megvitatásra, hogy egy válasz mindenkinek segítsen — és a következő frissítésbe kerülnek.</p>
+      <p class="ziel-kurz">Röviden: a felhasználók nem ügyfelek, hanem társfejlesztők.</p>
+    </div>
+
+    <div class="ziele-liste">
+      <div class="ziel">
+        <div class="ziel-nr">1</div>
+        <div><h4>Rögzítsd, ne gépeld</h4>
+          <p>Munkanap, tevékenységek (vezetés/munka/készenlét/szünet), szabadság/betegség és események egy koppintással — automatikus vezetésfelismeréssel GPS-en keresztül, hogy semmit ne felejts el.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">2</div>
+        <div><h4>Szabálysértések megelőzése, mielőtt megtörténnének</h4>
+          <p>Az EU-s vezetési és pihenőidők (561/2006/EK) élő figyelése figyelmeztetésekkel — hátralévő vezetési idő, következő szünet, kompenzációk. Vezetés közben csak a legfontosabb, nagyban, figyelemelterelés nélkül.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">3</div>
+        <div><h4>Papír helyett, munkától szabadítva</h4>
+          <p>Napi, heti és havi jelentések PDF-ben, óraleltérővel bérlapok, napidíjak, fuvarlevél (CMR), üzemanyag-napló, hétvégi pihenő-tervező — a sofőr irodai munkája egy appban.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">4</div>
+        <div><h4>Őszinteség a vezetői kártyával szemben</h4>
+          <p>A vezetői kártya beolvasása .ddd fájllal, USB- vagy Bluetooth-olvasóval, és összevetés a saját naplóval — szabálysértés-elemzéssel indoklással. A sofőr a vizsgáló előtt látja az eltéréseket.</p></div>
+      </div>
+    </div>
+
+    <div class="ziele-cols">
+      <div>
+        <h3>Amit képviselünk</h3>
+        <ul>
+          <li><b>Adatszuverenitás:</b> minden adat az eszközön marad — fiók, felhő és szerver nélkül</li>
+          <li><b>Offline-first:</b> teljesen hálózat nélkül is működik</li>
+          <li><b>Munkáltatótól független:</b> bármelyik járműben, bármelyik cégnél működik, céges hardver nélkül</li>
+          <li><b>Sofőrnyelv:</b> teljesen lefordítva 16 nyelvre (DE/EN/FR/NL/PL/ES/IT/RU/UK/RO/BG/HU/CS/LT/LV/ET)</li>
+          <li><b>Könnyű hozzáférés:</b> ingyenes, előfizetés nélkül — kamionsofőr építette kamionsofőröknek</li>
+        </ul>
+      </div>
+      <div class="anti">
+        <h3>Amit az alkalmazás tudatosan NEM akar</h3>
+        <ul>
+          <li>Nem tachográf-helyettesítő / nem jogszabályi nyilvántartás</li>
+          <li>Nincs munkáltatói dashboard / nincs távoli megfigyelés a sofőrökről</li>
+          <li>Nincs fiókrendszer, nincs backend, nincs adatmonetizálás</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen" class="section">
+    <span class="kicker">Minden fontos egy appban</span>
+    <h2>Készült <span class="accent">a kamionos hétköznapokra</span></h2>
+    <p class="section-sub">Sofőrök fejlesztették sofőröknek – nem irodai szoftver, hanem eszköz az útra.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="fahren_dark.png" alt="" class="card-icon">
+        <h3>Túrák</h3>
+        <p>Automatikus vezetésfelismerés GPS-en, tachográf- és kilométeróra-leolvasások, mentett útvonalak.</p>
+      </div>
+      <div class="card">
+        <img src="arbeiten_wrench_dark.png" alt="" class="card-icon">
+        <h3>Munkaidők</h3>
+        <p>Munkanap indítása és lezárása, vezetés, munka, készenlét és szünet rögzítése egy koppintással.</p>
+      </div>
+      <div class="card">
+        <img src="abfahrtskontrolle_clipboard_check_dark.png" alt="" class="card-icon">
+        <h3>Események</h3>
+        <p>Határátlépés, komp/vonat, rakodás, várakozási idő és egyebek rögzítése — országgal és kilométerrel, mint a tachográfon.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Heti szalag</h3>
+        <p>A heted tachográf-stílusú grafikonként — minden tevékenység egy pillantással.</p>
+      </div>
+      <div class="card">
+        <img src="berichte_file_lines_dark.png" alt="" class="card-icon">
+        <h3>Jelentések</h3>
+        <p>Műszak-, havi és EU-jelentések közvetlenül az adataidból — PDF-ben megosztható vagy nyomtatható.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Fizetés-ellenőrzés</h3>
+        <p>Írd be a fizetési lapod havi értékeit — az app ismeri a minimálbért és a kollektív szerződéseket 16 munkáltatói országban (többek között DE, AT, PL, NL, FR, CZ, HU, RO, LT), és a vezetési időkből kiszámolja a minimális jogosultságod.</p>
+      </div>
+      <div class="card">
+        <img src="bereitschaft_clock_dark.png" alt="" class="card-icon">
+        <h3>Vezetés és pihenés</h3>
+        <p>Hátralévő vezetési idő, pihenőidők és éjszakai munka — kompenzációs pihenőre vonatkozó jelzésekkel.</p>
+      </div>
+      <div class="card">
+        <img src="dashboard_house_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Törzsadatok és határidők</h3>
+        <p>Sofőrt és járművet egyszer hozod létre — emlékeztetőkkel a kártya-, tachográf- és műszaki határidőkre.</p>
+      </div>
+      <div class="card">
+        <img src="pause_mug_hot_dark.png" alt="" class="card-icon">
+        <h3>Helyi biztonsági mentés</h3>
+        <p>Titkosított mentés közvetlenül az eszközre – a telefonváltáshoz, teljesen felhő nélkül.</p>
+      </div>
+      <div class="card">
+        <img src="auswertung_chart_column_dark.png" alt="" class="card-icon">
+        <h3>Vezetői kártya és szabálysértések</h3>
+        <p>Kártyabeolvasás .ddd fájllal, USB (OTG) vagy Bluetooth-olvasóval. A szabálysértések indoklással jelennek meg, a kártyaadatokat PDF-ben vetheted össze a naplóval.</p>
+      </div>
+      <div class="card">
+        <img src="mehr_ellipsis_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Tolmács</h3>
+        <p>Élő fordító 16 nyelven rámpához, vámhoz és ellenőrzésekhez: beszélsz, röviden ellenőrzöd, felolvastatod — teljesen offline. Szótárral: több mint 500 hivatalos ellenőrző mondat (ECR) készen lefordítva.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section section-dark">
+    <span class="kicker">Így néz ki a valóságban</span>
+    <h2>Igazi képernyőképek, <span class="accent">szépítés nélkül</span></h2>
+    <p class="section-sub">Közvetlenül a TruckDaybook Basisból – ezt látod majd a telefonodon is.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="screen-start.png" alt="TruckDaybook Start-fül munkanap-vezérléssel, tevékenységekkel és vezetésiidő-csempékkel">
+        <figcaption>Start – munkanap indítása, tevékenység választása, pihenők szemmel tartása.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-tag.png" alt="Nap-fül a napi eszközökkel és a nap menetével">
+        <figcaption>Nap – eszközök, jegyzetek és a nap menete.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-alles.png" alt="Mindent-fül extrákkal, mint üzemanyag-tervező és járműcsere">
+        <figcaption>Mindent – extrák az üzemanyagtól a járműcseréig.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <blockquote>„Több idő arra, ami igazán számít – az útra.”</blockquote>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <span class="trust-icon">∞</span>
+          <h3>Örökké ingyenes</h3>
+          <p>Előfizetés, rejtett költségek és reklám nélkül – a TruckDaybook ingyenes marad.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🔒</span>
+          <h3>Az adataid nálad maradnak</h3>
+          <p>Minden helyben a telefonon tárolódik – felhasználói fiók nélkül.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🚛</span>
+          <h3>Sofőröktől sofőröknek</h3>
+          <p>A gyakorlatból fejlesztve – sofőrök építették, igazi profik visszajelzéseivel tökéletesítve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-light">
+    <span class="kicker">Ingyenes Androidra</span>
+    <h2>Már a <span class="accent">Google Play Store-ban</span></h2>
+    <p>A TruckDaybook Basis hivatalosan megjelent – töltsd le ingyen és indulj.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn-download" target="_blank" rel="noopener">🚛 Letöltés a Google Playről <small>Android · Play Store</small></a>
+
+    <p class="notify">Kérdésed van az appról?
+      <a href="mailto:info@truckdaybook.de?subject=K%C3%A9rd%C3%A9s%20TruckDaybook" class="btn btn-notify">✉ Írj nekünk</a>
+    </p>
+  </section>
+
+  <section id="demo" class="section section-dark demo">
+    <span class="kicker">Interaktív előnézet</span>
+    <h2>Próbáld ki <span class="accent">élőben</span></h2>
+    <p class="section-sub">A TruckDaybook Basis közvetlenül a böngészőben kipróbálható – letöltés és regisztráció nélkül. (A demó jelenleg németül.)</p>
+    <div class="demo-frame">
+      <iframe src="app.html" title="TruckDaybook Basis – élő demó" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <span class="kicker">Gyakori kérdések</span>
+    <h2>Jó <span class="accent">tudni</span></h2>
+    <div class="faq-list">
+      <details>
+        <summary>Kerül valamibe a TruckDaybook?</summary>
+        <p>Nem – örökké ingyenes. Előfizetés, rejtett költségek és reklám nélkül.</p>
+      </details>
+      <details>
+        <summary>Működik az alkalmazás internet nélkül is?</summary>
+        <p>Igen, teljesen. Minden adat helyben a telefonon tárolódik – útközben nincs szükség kapcsolatra.</p>
+      </details>
+      <details>
+        <summary>Feltöltődnek valahová az adataim?</summary>
+        <p>Nem. A túráid, az időid és a törzsadataid kizárólag a készüléken maradnak. Nincs felhasználói fiók és szerver sem.</p>
+      </details>
+      <details>
+        <summary>Az app helyettesíti a tachográfot?</summary>
+        <p>Nem – a TruckDaybook nem helyettesíti a törvényileg előírt rögzítéseket. A tachográf a járművet dokumentálja, a TruckDaybook téged mint sofőrt: vezetés, munka, készenlét és szünet személyes bizonyítékként – beleértve azokat az időket, amiket a tacho nem lát.</p>
+      </details>
+      <details>
+        <summary>Hogyan ismeri fel az app a túrákat tachográf-kapcsolat nélkül?</summary>
+        <p>Automatikusan GPS-en keresztül – semmit nem kell kézzel rögzítened. Amikor elindulsz, az app magától jelentkezik (értesítés + jelzőablak); elég egy koppintás a „Vezetés indítása“ gombra. A lámpás állások és rövid dugók nem szakítják meg a túrát – szándékosan, mert a tachográf egy perc után átkapcsol, a munkanapod viszont másképp érezhető. A telephelyi vagy GPS nélküli rövid utakat koppintással rögzíted. A TruckDaybook tudatosan nem másodperc-pontos tacho-nyilvántartás, hanem digitális útnapló vezetésiidő-ellenőrzéssel.</p>
+      </details>
+      <details>
+        <summary>A vezetői kártyám már tárolja az időket – minek az app?</summary>
+        <p>A vezetői kártya csak a tachográf vezetési ideit tartalmazza. Ami nem: a teljes munkaidőd a rakodással, készenléttel és egyéb tevékenységekkel. A TruckDaybook ebből óraleltérőket, napi/heti/havi jelentéseket készít PDF-ben, napidíj- és szabadság-áttekintést, valamint a vezetési- és pihenőidőid képét – hasznos fizetésnél, ellenőrzésnél vagy vitában.</p>
+      </details>
+      <details>
+        <summary>Az app a fizetésemet is ellenőrzi?</summary>
+        <p>Igen. A Törzsadatok → Havi értékek alatt beírod a fizetési lapod adóköteles bruttóját – az app azonnal kiszámolja a tényleges órabéred. A munkáltató országától függően a törvényi minimálbért (pl. Németország a hónap történetileg helyes tarifájával) vagy a kollektív szerződést (pl. osztrák spedíciós KV, holland CAO, francia CCN transports routiers) ellenőrzi – összesen <b>16 munkáltatói ország</b>, mindegyik saját pótlékokkal, minimálbér-történettel, ünnepnapokkal, napidíjakkal és szabadság-igényekkel. Az óraleltérő emellett célszámítást mutat: mit kellett volna minimálisan tartalmaznia a lapodnak a rögzített órákból – túlóra-felbontással és euróban megadott hiánnyal. Egyszerűsített plauzibilitás-ellenőrzés, nem bérszámfejtés – de erős eszköz a fizetési lap ellenőrzéséhez.</p>
+      </details>
+      <details>
+        <summary>Hogyan olvassam be a vezetői kártyámat az apppal?</summary>
+        <p>Három út, attól függően, amid van: a legkönnyebb a <b>.ddd fájl</b> importálása (pl. a szerviz kiolvasó készülékéből – ingyenes). Közvetlenül a telefonon bármely <b>USB kártyaolvasóval</b> (CCID szabvány, ~15 €-tól) plusz OTG-adapterrel – vagy vezeték nélkül <b>Bluetooth-olvasóval</b>, mint a Feitian bR301BLE (~70 €). Figyelem: a Feitian bR500 tiszta NFC-olvasó, és nem tudja beolvasni a vezetői kártyát (kontaktchip-kártya). A kártyaadatokból az app lehetséges szabálysértéseket mutat – mindegyiket indoklással – és PDF-ben veti össze a kártyát a naplóddal.</p>
+      </details>
+      <details>
+        <summary>Segíthet az app külföldi ellenőrzésnél kommunikálni?</summary>
+        <p>Igen. A beépített <b>tolmács</b> élőben fordít a te nyelved és 15 másik nyelv között – teljesen offline a készüléken. Beszélsz, röviden ellenőrzöd a felismert szöveget (az alternatívák koppinthatók), és felolvastatod a fordítást; egy visszafordítási sor mutatja, hogyan értette a másik fél a mondatot. A tipikus helyzetekhez <b>szótár</b> tartozik több mint 500 kész mondattal – köztük a hivatalos kérdés-válasz gyűjteménnyel, amelyet maguk az európai ellenőrző szervek is használnak (ECR): kapubejelentés, rakodás, közúti ellenőrzés, veszélyes áruk, tachográf, üzemzavar, üzemanyag/útadó.</p>
+      </details>
+      <details>
+        <summary>Van az appból iOS-verzió is?</summary>
+        <p>Jelenleg Androidra fejlesztünk. iOS-verzió tervezett – ha iPhone-on tesztelnél, írj az <a href="mailto:info@truckdaybook.de">info@truckdaybook.de</a> címre, és szólunk, amint az iOS-tesztkör indul. Addig a böngészőben is kipróbálhatod – lásd <a href="#demo">Interaktív előnézet</a> fent.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" class="section section-light">
+    <span class="kicker">Kapcsolat és támogatás</span>
+    <h2>Közvetlen <span class="accent">vonal hozzánk</span></h2>
+    <p class="section-sub">Kérdés, javaslat vagy probléma? Csak írj nekünk – minden levelet elolvasunk és személyesen válaszolunk.</p>
+    <div class="tester-cta">
+      <h3>TruckDaybook <span class="accent">Támogatás</span></h3>
+      <p>Közvetlenül a fejlesztőtől – sofőrtől sofőrnek:</p>
+      <div class="tester-steps">
+        <a href="mailto:info@truckdaybook.de?subject=K%C3%A9rd%C3%A9s%20TruckDaybook" class="btn">✉️ info@truckdaybook.de</a>
+      </div>
+      <p class="hint">A sofőr-közösséget közvetlenül az appban találod.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="impressum.html">Impresszum (DE)</a>
+      <a href="datenschutz.html">Adatvédelem (DE)</a>
+      <a href="mailto:info@truckdaybook.de">Kapcsolat</a>
+    </div>
+    <p class="copyright">© 2026 TruckDaybook. Minden jog fenntartva.</p>
+  </footer>
+</body>
+</html>

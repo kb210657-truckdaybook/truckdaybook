@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="nl" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruckDaybook – Het digitale logboek voor vrachtwagenchauffeurs. Registreer rijden, werken, beschikbaarheid en pauze met één tik. Lees je bestuurderskaart uit (.ddd, USB- of Bluetooth-lezer), controleer overtredingen met reden – volledig offline en gratis op Google Play.">
+  <title>TruckDaybook | Het digitale logboek voor vrachtwagenchauffeurs</title>
+  <link rel="icon" type="image/png" href="truckdaybook-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
+    localStorage.setItem('td-lang', 'nl');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="truckdaybook_logo.png" alt="TruckDaybook Logo" class="brand-logo">
+        <span class="brand-name">Truck<span class="accent">Daybook</span></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#funktionen">Functies</a>
+        <a href="#screenshots">Zo ziet het eruit</a>
+        <a href="#ziele">Doelen</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community">Contact</a>
+        <a href="mailto:info@truckdaybook.de">Contact</a>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en">English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl" selected>Nederlands</option><option value="pl.html" data-lang="pl">Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk">Українська</option><option value="ro.html" data-lang="ro">Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu">Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv">Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
+      </nav>
+      <a href="#download" class="btn btn-sm">Nu starten</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="kicker">Het digitale logboek voor vrachtwagenchauffeurs</span>
+        <h1>Jouw ritten.<br>Jouw <span class="accent">Daybook.</span></h1>
+        <p class="hero-sub">Rijden, werken, beschikbaarheid, pauze – één tik in plaats van papierwerk. GPS herkent ritten automatisch, rapporten exporteer je als pdf – alles volledig offline op je telefoon.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn" target="_blank" rel="noopener">Nu op Google Play</a>
+          <a href="#demo" class="btn btn-outline">Live testen</a>
+        </div>
+        <ul class="hero-badges">
+          <li>∞ Voor altijd gratis</li>
+          <li>🔒 Data blijft op je telefoon</li>
+          <li>📱 Offline te gebruiken</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="hero-truck.png" alt="Vrachtwagen bij zonsondergang met TruckDaybook-app op een smartphone">
+      </div>
+    </div>
+  </section>
+
+  <section id="ziele" class="section">
+    <span class="kicker">Waar de app voor dient</span>
+    <h2>Onze <span class="accent">doelen</span></h2>
+
+    <div class="ziel-lead">De vrachtwagenchauffeur een digitaal logboek geven waarmee hij zijn rij-, werk- en rusttijden <strong>zelf controleert en aantoont</strong> — zonder dat iemand hem bewaakt. De app is een controle-instrument <strong>van de chauffeur voor de chauffeur</strong> — ze vervangt bewust niet de tachograaf en is geen controlesoftware voor de werkgever.</div>
+
+    <div class="ziel-community">
+      <h3>Elke gebruiker is deel van de <span class="accent">community</span></h3>
+      <p>TruckDaybook wordt niet door een concern voor „de markt“ gebouwd, maar door een vrachtwagenchauffeur samen met de mensen die de app dagelijks gebruiken. Foutmeldingen en wensen uit de praktijk komen via de Telegram-community direct bij de ontwikkelaar terecht — worden openbaar besproken zodat een antwoord iedereen helpt — en belanden in de volgende update.</p>
+      <p class="ziel-kurz">Kortom: gebruikers zijn geen klanten, maar mede-ontwikkelaars.</p>
+    </div>
+
+    <div class="ziele-liste">
+      <div class="ziel">
+        <div class="ziel-nr">1</div>
+        <div><h4>Registreren, niet typen</h4>
+          <p>Werkdag, activiteiten (rijden/werken/beschikbaarheid/pauze), vakantie/ziekte en gebeurtenissen met een tik vastleggen — met automatische rijherkenning via GPS zodat niets vergeten wordt.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">2</div>
+        <div><h4>Overtredingen voorkomen voordat ze gebeuren</h4>
+          <p>EU-rij- en rusttijden (VO 561/2006) live bewaken en waarschuwen — resterende rijtijd, volgende pauze, compensaties. Tijdens het rijden alleen het nodige groot tonen, geen afleiding.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">3</div>
+        <div><h4>Papier vervangen, werk uit handen nemen</h4>
+          <p>Dag-, week- en maandrapporten als pdf, urenstaten met toeslagen, onkostenvergoedingen/daggelden, vrachtbrief (CMR), tankjournaal, weekendrust-planner — het kantoorwerk van de chauffeur in één app.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">4</div>
+        <div><h4>Eerlijkheid over de bestuurderskaart</h4>
+          <p>Bestuurderskaart inlezen via .ddd-bestand, USB- of Bluetooth-lezer en afstemmen met je eigen logboek — inclusief overtredingsanalyse met reden. De chauffeur ziet verschillen voordat de controleur ze ziet.</p></div>
+      </div>
+    </div>
+
+    <div class="ziele-cols">
+      <div>
+        <h3>Waar we voor staan</h3>
+        <ul>
+          <li><b>Data-soevereiniteit:</b> alle data blijft op het apparaat — geen account, geen cloud, geen server</li>
+          <li><b>Offline-first:</b> werkt volledig zonder netwerk</li>
+          <li><b>Werkgever-onafhankelijk:</b> werkt in elk voertuig, bij elk bedrijf, zonder bedrijfshardware</li>
+          <li><b>Chauffeurstaal:</b> volledig vertaald in 16 talen (DE/EN/FR/NL/PL/ES/IT/RU/UK/RO/BG/HU/CS/LT/LV/ET)</li>
+          <li><b>Laagdrempelig:</b> gratis, zonder abonnement — gebouwd door een chauffeur voor chauffeurs</li>
+        </ul>
+      </div>
+      <div class="anti">
+        <h3>Wat de app bewust NIET wil</h3>
+        <ul>
+          <li>Geen tachograaf-vervanger / geen wettelijke registratie</li>
+          <li>Geen werkgever-dashboard / geen monitoring van chauffeurs op afstand</li>
+          <li>Geen accountsysteem, geen backend, geen data-monetisering</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen" class="section">
+    <span class="kicker">Alles belangrijke in één app</span>
+    <h2>Gemaakt voor <span class="accent">het dagelijks leven in de truck</span></h2>
+    <p class="section-sub">Ontwikkeld door chauffeurs voor chauffeurs – geen kantoorsoftware, maar een werktuig voor de weg.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="fahren_dark.png" alt="" class="card-icon">
+        <h3>Ritten</h3>
+        <p>Automatische rijherkenning via GPS, tacho- en kilometerstanden, opgeslagen routes.</p>
+      </div>
+      <div class="card">
+        <img src="arbeiten_wrench_dark.png" alt="" class="card-icon">
+        <h3>Werktijden</h3>
+        <p>Werkdag starten en beëindigen, rijden, werken, beschikbaarheid en pauze met een tik vastleggen.</p>
+      </div>
+      <div class="card">
+        <img src="abfahrtskontrolle_clipboard_check_dark.png" alt="" class="card-icon">
+        <h3>Gebeurtenissen</h3>
+        <p>Grensovergang, veer/trein, laden, wachttijd e.a. bijhouden — met land en kilometerstand, zoals op de tachograaf.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Weekstrook</h3>
+        <p>Jouw week als diagramstrook in tachograaf-stijl — alle activiteiten in één oogopslag.</p>
+      </div>
+      <div class="card">
+        <img src="berichte_file_lines_dark.png" alt="" class="card-icon">
+        <h3>Rapporten</h3>
+        <p>Dienst-, maand- en EU-rapporten direct uit je data — als pdf delen of printen.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Loon-check</h3>
+        <p>Maandbedragen van je loonstrook invoeren – de app kent minimumloon en cao in 16 werkgeverslanden (o.a. DE, AT, PL, NL, FR, CZ, HU, RO, LT) en rekent je minimumaanspraak uit op basis van de rijtijden.</p>
+      </div>
+      <div class="card">
+        <img src="bereitschaft_clock_dark.png" alt="" class="card-icon">
+        <h3>Rij- &amp; rusttijden</h3>
+        <p>Resterende rijtijd, rusttijden en nachtarbeid — met verwijzingen naar compensatierust.</p>
+      </div>
+      <div class="card">
+        <img src="dashboard_house_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Stamdata &amp; deadlines</h3>
+        <p>Chauffeur en voertuig eenmalig aanleggen — met herinnering aan kaart-, tacho- en keuringstermijnen.</p>
+      </div>
+      <div class="card">
+        <img src="pause_mug_hot_dark.png" alt="" class="card-icon">
+        <h3>Lokale back-up</h3>
+        <p>Versleutelde back-up direct op het apparaat – voor de telefoonwissel, helemaal zonder cloud.</p>
+      </div>
+      <div class="card">
+        <img src="auswertung_chart_column_dark.png" alt="" class="card-icon">
+        <h3>Bestuurderskaart &amp; overtredingen</h3>
+        <p>Bestuurderskaart inlezen via .ddd-bestand, USB-kaartlezer (OTG) of Bluetooth-lezer. Overtredingen worden met reden getoond, kaartdata stem je per pdf af met het logboek.</p>
+      </div>
+      <div class="card">
+        <img src="mehr_ellipsis_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Tolk</h3>
+        <p>Live-vertaler in 16 talen voor laaddock, douane en controles: spreek in, kort controleren, laten voorlezen – volledig offline. Met woordenboek: ruim 500 officiële controlezinnen (ECR) kant-en-klaar vertaald.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section section-dark">
+    <span class="kicker">Zo ziet het er echt uit</span>
+    <h2>Echte screenshots, <span class="accent">geen opsmuk</span></h2>
+    <p class="section-sub">Rechtstreeks uit TruckDaybook Basis – dit zie je ook op je telefoon.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="screen-start.png" alt="TruckDaybook Start-tab met werkdag-bediening, activiteiten en rijtijd-tegels">
+        <figcaption>Start – werkdag starten, activiteit kiezen, rusttijden in beeld.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-tag.png" alt="Dag-tab met dagelijkse gereedschappen en het dagverloop">
+        <figcaption>Dag – gereedschappen, notities en het dagverloop.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-alles.png" alt="Alles-tab met extra functies zoals tankstop-planner en voertuigwissel">
+        <figcaption>Alles – extra functies van tankstop tot voertuigwissel.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <blockquote>„Meer tijd voor wat er echt toe doet – de weg.“</blockquote>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <span class="trust-icon">∞</span>
+          <h3>Voor altijd gratis</h3>
+          <p>Geen abonnement, geen verborgen kosten, geen reclame – TruckDaybook blijft gratis.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🔒</span>
+          <h3>Je data blijft bij jou</h3>
+          <p>Alles wordt lokaal op je telefoon opgeslagen – geen gebruikersaccount nodig.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🚛</span>
+          <h3>Door chauffeurs voor chauffeurs</h3>
+          <p>Ontwikkeld vanuit de praktijk – gebouwd door chauffeurs, verbeterd door feedback van echte beroepschauffeurs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-light">
+    <span class="kicker">Gratis voor Android</span>
+    <h2>Nu in de <span class="accent">Google Play Store</span></h2>
+    <p>TruckDaybook Basis is officieel uitgebracht – gratis downloaden en rijden.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn-download" target="_blank" rel="noopener">🚛 Downloaden op Google Play <small>Android · Play Store</small></a>
+
+    <p class="notify">Vragen over de app?
+      <a href="mailto:info@truckdaybook.de?subject=Vraag%20TruckDaybook" class="btn btn-notify">✉ Schrijf ons</a>
+    </p>
+  </section>
+
+  <section id="demo" class="section section-dark demo">
+    <span class="kicker">Interactieve preview</span>
+    <h2>App <span class="accent">live testen</span></h2>
+    <p class="section-sub">TruckDaybook Basis direct in de browser uitproberen – zonder download, zonder aanmelding. (Demo momenteel in het Duits.)</p>
+    <div class="demo-frame">
+      <iframe src="app.html" title="TruckDaybook Basis – live-demo" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <span class="kicker">Veelgestelde vragen</span>
+    <h2>Goed om te <span class="accent">weten</span></h2>
+    <div class="faq-list">
+      <details>
+        <summary>Kost TruckDaybook iets?</summary>
+        <p>Nee – voor altijd gratis. Geen abonnement, geen verborgen kosten, geen reclame.</p>
+      </details>
+      <details>
+        <summary>Werkt de app ook zonder internet?</summary>
+        <p>Ja, volledig. Alle data wordt lokaal op je telefoon opgeslagen – onderweg heb je geen verbinding nodig.</p>
+      </details>
+      <details>
+        <summary>Worden mijn gegevens ergens geüpload?</summary>
+        <p>Nee. Je ritten, tijden en stamdata blijven uitsluitend op je apparaat. Er is geen gebruikersaccount en geen server.</p>
+      </details>
+      <details>
+        <summary>Vervangt de app de tachograaf?</summary>
+        <p>Nee – TruckDaybook vervangt geen wettelijk voorgeschreven registraties. De tachograaf documenteert het voertuig, TruckDaybook documenteert jou als chauffeur: rijtijd, arbeidstijd, beschikbaarheid en pauze als persoonlijk bewijs – inclusief de tijden die de tacho niet ziet.</p>
+      </details>
+      <details>
+        <summary>Hoe herkent de app ritten zonder aansluiting op de tachograaf?</summary>
+        <p>Automatisch via GPS – je hoeft niets handmatig vast te leggen. Als je wegrijdt, meldt de app zich vanzelf (melding + hintvenster); een tik op „Rijden starten“ volstaat. Stoplichten en korte files onderbreken de rit niet – bewust, want de tacho springt na een minuut om, jouw werkdag voelt anders. Korte ritten op bedrijfsterrein of zonder GPS leg je met een tik vast. TruckDaybook is bewust geen seconde-nauwkeurige tacho-registratie, maar een digitaal logboek met rijtijdcontrole.</p>
+      </details>
+      <details>
+        <summary>Mijn bestuurderskaart slaat de tijden toch al op – waarvoor de app?</summary>
+        <p>De bestuurderskaart bevat alleen de tacho-rijtijden. Wat ze niet bevat: je volledige arbeidstijd met laden/lossen, beschikbaarheid en overige activiteiten. TruckDaybook levert daaruit urenstaten, dag-, week- en maandrapporten als pdf, een vergoedingen- en vakantieoverzicht en het overzicht over je rij- en rusttijden – handig bij loonafrekening, controle of geschil.</p>
+      </details>
+      <details>
+        <summary>Controleert de app ook mijn loon?</summary>
+        <p>Ja. Onder Stamdata → Maandwaarden tik je het fiscale brutoloon van je afrekening in – de app rekent daar direct je effectieve uurloon uit. Afhankelijk van het werkgeversland controleert ze het wettelijke minimumloon (bijv. Duitsland met het historisch juiste tarief van de maand) of de cao (bijv. Speditions-KV in Oostenrijk, CAO Beroepsgoederenvervoer in Nederland, CCN transports routiers in Frankrijk) – in totaal <b>16 werkgeverslanden</b> met eigen toeslagen, minimumloon-historie, feestdagen, daggelden en vakantieaanspraak. De urenstaat toont bovendien een soll-afrekening: wat je strook uit de vastgelegde uren minimaal moest bevatten – inclusief overwerk-uitsplitsing en te kort in euro. Een vereenvoudigde plausibiliteitscontrole, geen loonverrekening – maar een sterk instrument om je afrekening te controleren.</p>
+      </details>
+      <details>
+        <summary>Hoe lees ik mijn bestuurderskaart met de app uit?</summary>
+        <p>Drie manieren, afhankelijk van wat je hebt: het makkelijkst importeer je het <b>.ddd-bestand</b> (bijv. van het uitleesapparaat in de werkplaats – kost niets). Direct op de telefoon werkt het met elke willekeurige <b>USB-kaartlezer</b> (CCID-standaard, vanaf ca. €15) plus OTG-adapter – of draadloos met een <b>Bluetooth-lezer</b> zoals de Feitian bR301BLE (ca. €70). Let op: de Feitian bR500 is een zuivere NFC-lezer en kan de bestuurderskaart (contact-chipkaart) niet lezen. Uit de kaartdata toont de app mogelijke overtredingen – elk met reden – en stemt de kaart per pdf af met je logboek.</p>
+      </details>
+      <details>
+        <summary>Kan de app me helpen communiceren bij een controle in het buitenland?</summary>
+        <p>Ja. De ingebouwde <b>tolk</b> vertaalt live tussen jouw taal en 15 andere landstalen – volledig offline op het apparaat. Je spreekt in, controleert de herkende tekst kort (alternatieven zijn aan te tikken) en laat de vertaling voorlezen; een terugvertaalregel toont hoe de ander de zin begreep. Voor de typische situaties is er een <b>woordenboek</b> met ruim 500 kant-en-klare standaardzinnen – waaronder de officiële vraag-en-antwoordverzameling die Europese controleorganen zelf gebruiken (ECR): aanmelding bij de poort, laden/lossen, wegcontrole, gevaarlijke stoffen, tachograaf, pech, tanken/tol.</p>
+      </details>
+      <details>
+        <summary>Is er de app ook voor iOS?</summary>
+        <p>Momenteel ontwikkelen we voor Android. Een iOS-versie is gepland – wil je op de iPhone testen, mail dan naar <a href="mailto:info@truckdaybook.de">info@truckdaybook.de</a>, dan laten we het weten zodra de iOS-testronde start. Tot dan kun je de app ook in de browser uitproberen – zie <a href="#demo">Interactieve preview</a> hierboven.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" class="section section-light">
+    <span class="kicker">Contact &amp; support</span>
+    <h2>De directe <span class="accent">lijn naar ons</span></h2>
+    <p class="section-sub">Vragen, suggesties of problemen? Schrijf ons gewoon – we lezen elke mail en antwoorden persoonlijk.</p>
+    <div class="tester-cta">
+      <h3>TruckDaybook <span class="accent">Support</span></h3>
+      <p>Direct van de ontwikkelaar – van chauffeur tot chauffeur:</p>
+      <div class="tester-steps">
+        <a href="mailto:info@truckdaybook.de?subject=Vraag%20TruckDaybook" class="btn">✉️ info@truckdaybook.de</a>
+      </div>
+      <p class="hint">De chauffeurs-community vind je direct in de app.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="impressum.html">Impressum (DE)</a>
+      <a href="datenschutz.html">Privacy (DE)</a>
+      <a href="mailto:info@truckdaybook.de">Contact</a>
+    </div>
+    <p class="copyright">© 2026 TruckDaybook. Alle rechten voorbehouden.</p>
+  </footer>
+</body>
+</html>

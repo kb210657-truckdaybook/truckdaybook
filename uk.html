@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="uk" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruckDaybook – цифровий дорожній журнал для далекобійників. Фіксуйте водіння, роботу, чергування та перерви одним дотиком. Зчитуйте картку водія (.ddd, USB- або Bluetooth-рідер), перевіряйте порушення з причинами – повністю офлайн і безкоштовно в Google Play.">
+  <title>TruckDaybook | Цифровий дорожній журнал для далекобійників</title>
+  <link rel="icon" type="image/png" href="truckdaybook-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
+    localStorage.setItem('td-lang', 'uk');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="truckdaybook_logo.png" alt="TruckDaybook Logo" class="brand-logo">
+        <span class="brand-name">Truck<span class="accent">Daybook</span></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#funktionen">Функції</a>
+        <a href="#screenshots">Як виглядає</a>
+        <a href="#ziele">Цілі</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community">Контакт</a>
+        <a href="mailto:info@truckdaybook.de">Контакт</a>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en">English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl">Nederlands</option><option value="pl.html" data-lang="pl">Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk" selected>Українська</option><option value="ro.html" data-lang="ro">Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu">Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv">Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
+      </nav>
+      <a href="#download" class="btn btn-sm">Почати</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="kicker">Цифровий дорожній журнал для далекобійників</span>
+        <h1>Ваші рейси.<br>Ваш <span class="accent">Daybook.</span></h1>
+        <p class="hero-sub">Водіння, робота, чергування, перерва – один дотик замість паперової роботи. GPS розпізнає рейси автоматично, звіти експортуються в PDF – усе повністю офлайн на телефоні.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn" target="_blank" rel="noopener">Завантажити в Google Play</a>
+          <a href="#demo" class="btn btn-outline">Спробувати</a>
+        </div>
+        <ul class="hero-badges">
+          <li>∞ Безкоштовно назавжди</li>
+          <li>🔒 Дані лишаються в телефоні</li>
+          <li>📱 Працює офлайн</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="hero-truck.png" alt="Вантажівка на заході сонця з застосунком TruckDaybook на смартфоні">
+      </div>
+    </div>
+  </section>
+
+  <section id="ziele" class="section">
+    <span class="kicker">Для чого потрібен застосунок</span>
+    <h2>Наші <span class="accent">цілі</span></h2>
+
+    <div class="ziel-lead">Дати водію вантажівки цифровий журнал, з яким він <strong>сам контролює і доводить</strong> свої часи водіння, роботи й відпочинку — без нагляду з боку кого-небудь. Застосунок — інструмент контролю <strong>водія для водія</strong> — він навмисно не замінює тахограф і не є контрольним ПЗ для роботодавця.</div>
+
+    <div class="ziel-community">
+      <h3>Кожен користувач — частина <span class="accent">спільноти</span></h3>
+      <p>TruckDaybook створює не корпорація для «ринку», а далекобійник разом з тими, хто користується застосунком щодня. Звіти про помилки та побажання з практики надходять через Telegram-спільноту напряму розробнику — обговорюються публічно, щоб одна відповідь допомагала всім — і потрапляють у наступне оновлення.</p>
+      <p class="ziel-kurz">Коротко: користувачі — не клієнти, а співавтори.</p>
+    </div>
+
+    <div class="ziele-liste">
+      <div class="ziel">
+        <div class="ziel-nr">1</div>
+        <div><h4>Фіксувати, а не вбивати</h4>
+          <p>Робочий день, активності (водіння/робота/чергування/перерва), відпустка/лікарняний і події — одним дотиком, з автоматичним розпізнаванням водіння за GPS, щоб нічого не забути.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">2</div>
+        <div><h4>Запобігати порушенням до того, як вони стануться</h4>
+          <p>Живий контроль часу водіння та відпочинку ЄС (Регл. 561/2006) із попередженнями — час водіння, що лишився, наступна перерва, компенсації. За кермом лише найважливіше й крупно, без відволікання.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">3</div>
+        <div><h4>Замінити папір, розвантажити роботу</h4>
+          <p>Денні, тижневі та місячні звіти в PDF, табелі з надбавками, добові, транспортна накладна (CMR), журнал заправок, планувальник вихідного відпочинку — вся «офісна» робота водія в одному застосунку.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">4</div>
+        <div><h4>Чесність щодо картки водія</h4>
+          <p>Зчитати картку водія через .ddd-файл, USB- або Bluetooth-рідер і звірити з власним журналом — з аналізом порушень і причинами. Водій бачить розбіжності раніше за інспектора.</p></div>
+      </div>
+    </div>
+
+    <div class="ziele-cols">
+      <div>
+        <h3>За що ми виступаємо</h3>
+        <ul>
+          <li><b>Суверенітет даних:</b> усі дані лишаються на пристрої — без акаунта, без хмари, без сервера</li>
+          <li><b>Офлайн-перший:</b> працює повністю без мережі</li>
+          <li><b>Незалежність від роботодавця:</b> працює в будь-якому автомобілі, у будь-якій компанії, без корпоративного обладнання</li>
+          <li><b>Мова водія:</b> повний переклад 16 мовами (DE/EN/FR/NL/PL/ES/IT/RU/UK/RO/BG/HU/CS/LT/LV/ET)</li>
+          <li><b>Доступність:</b> безкоштовно, без підписки — створено далекобійником для далекобійників</li>
+        </ul>
+      </div>
+      <div class="anti">
+        <h3>Чого застосунок свідомо НЕ хоче</h3>
+        <ul>
+          <li>Не замінювати тахограф / не вести юридично обов'язковий облік</li>
+          <li>Нема панелі роботодавця / нема віддаленого нагляду за водіями</li>
+          <li>Нема системи акаунтів, нема бекенду, нема монетизації даних</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen" class="section">
+    <span class="kicker">Усе важливе в одному застосунку</span>
+    <h2>Створено для <span class="accent">буденності в фурі</span></h2>
+    <p class="section-sub">Розроблено водіями для водіїв — не офісний софт, а інструмент для дороги.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="fahren_dark.png" alt="" class="card-icon">
+        <h3>Рейси</h3>
+        <p>Автоматичне розпізнавання водіння за GPS, показання тахографа й одометра, збережені маршрути.</p>
+      </div>
+      <div class="card">
+        <img src="arbeiten_wrench_dark.png" alt="" class="card-icon">
+        <h3>Робочий час</h3>
+        <p>Початок і кінець робочого дня, фіксація водіння, роботи, чергування і перерв одним дотиком.</p>
+      </div>
+      <div class="card">
+        <img src="abfahrtskontrolle_clipboard_check_dark.png" alt="" class="card-icon">
+        <h3>Події</h3>
+        <p>Фіксуйте перетин кордону, пором/поїзд, завантаження, час очікування та інше — з країною і пробігом, як на тахографі.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Тижнева стрічка</h3>
+        <p>Ваш тиждень у вигляді графічної стрічки в стилі тахографа — усі активності з першого погляду.</p>
+      </div>
+      <div class="card">
+        <img src="berichte_file_lines_dark.png" alt="" class="card-icon">
+        <h3>Звіти</h3>
+        <p>Звіти по зміні, місяцю і ЄС прямо з ваших даних — для надсилання чи друку в PDF.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Перевірка зарплати</h3>
+        <p>Вносьте місячні значення з розрахункового листа — застосунок знає мінімальну зарплату і колективні договори в 16 країнах роботодавця (зокрема DE, AT, PL, NL, FR, CZ, HU, RO, LT) і рахує вашу мінімальну вимогу за часами водіння.</p>
+      </div>
+      <div class="card">
+        <img src="bereitschaft_clock_dark.png" alt="" class="card-icon">
+        <h3>Водіння й відпочинок</h3>
+        <p>Час водіння, що лишився, періоди відпочинку і нічна робота — з вказівками на компенсаційний відпочинок.</p>
+      </div>
+      <div class="card">
+        <img src="dashboard_house_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Базові дані й терміни</h3>
+        <p>Водія й автомобіль заводите один раз — з нагадуваннями про терміни картки, тахографа й техогляду.</p>
+      </div>
+      <div class="card">
+        <img src="pause_mug_hot_dark.png" alt="" class="card-icon">
+        <h3>Локальний бекап</h3>
+        <p>Зашифрована резервна копія просто на пристрої — для зміни телефона, зовсім без хмари.</p>
+      </div>
+      <div class="card">
+        <img src="auswertung_chart_column_dark.png" alt="" class="card-icon">
+        <h3>Картка водія й порушення</h3>
+        <p>Зчитування картки через .ddd-файл, USB-рідер (OTG) або Bluetooth-рідер. Порушення показуються з причинами, дані картки звіряються з журналом через PDF.</p>
+      </div>
+      <div class="card">
+        <img src="mehr_ellipsis_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Перекладач</h3>
+        <p>Живий перекладач 16 мовами для рампи, митниці й контролів: говоріть, коротко перевірте, дайте прочитати вголос — повністю офлайн. З розмовником: понад 500 офіційних фраз для перевірок (ECR) уже перекладено.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section section-dark">
+    <span class="kicker">Як це виглядає насправді</span>
+    <h2>Справжні скриншоти, <span class="accent">без прикрас</span></h2>
+    <p class="section-sub">Прямо з TruckDaybook Basis — саме це ви побачите на своєму телефоні.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="screen-start.png" alt="Вкладка «Старт» TruckDaybook з керуванням робочим днем, активностями й плитками часу водіння">
+        <figcaption>Старт — почати робочий день, обрати активність, стежити за відпочинком.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-tag.png" alt="Вкладка «День» з щоденними інструментами й ходом дня">
+        <figcaption>День — інструменти, нотатки й хід дня.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-alles.png" alt="Вкладка «Все» з додатковими функціями: планувальник заправок і зміна автомобіля">
+        <figcaption>Все — додаткові функції від заправки до зміни автомобіля.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <blockquote>«Більше часу на те, що справді важливо — дорога.»</blockquote>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <span class="trust-icon">∞</span>
+          <h3>Безкоштовно назавжди</h3>
+          <p>Без підписки, без прихованих витрат, без реклами — TruckDaybook лишається безкоштовним.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🔒</span>
+          <h3>Ваші дані лишаються у вас</h3>
+          <p>Усе зберігається локально на телефоні — без акаунта користувача.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🚛</span>
+          <h3>Від водіїв водіям</h3>
+          <p>Розроблено з практики — створено водіями, вдосконалюється відгуками справжніх професіоналів.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-light">
+    <span class="kicker">Безкоштовно для Android</span>
+    <h2>Вже в <span class="accent">Google Play Store</span></h2>
+    <p>TruckDaybook Basis офіційно випущений — завантажуйте безкоштовно і в дорогу.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn-download" target="_blank" rel="noopener">🚛 Завантажити в Google Play <small>Android · Play Store</small></a>
+
+    <p class="notify">Питання щодо застосунку?
+      <a href="mailto:info@truckdaybook.de?subject=%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%BD%D1%8F%20TruckDaybook" class="btn btn-notify">✉ Напишіть нам</a>
+    </p>
+  </section>
+
+  <section id="demo" class="section section-dark demo">
+    <span class="kicker">Інтерактивний перегляд</span>
+    <h2>Застосунок <span class="accent">вживу</span></h2>
+    <p class="section-sub">Спробуйте TruckDaybook Basis прямо в браузері — без завантаження й реєстрації. (Демо наразі німецькою.)</p>
+    <div class="demo-frame">
+      <iframe src="app.html" title="TruckDaybook Basis — живе демо" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <span class="kicker">Часті питання</span>
+    <h2>Корисно <span class="accent">знати</span></h2>
+    <div class="faq-list">
+      <details>
+        <summary>TruckDaybook щось коштує?</summary>
+        <p>Ні — безкоштовно назавжди. Без підписки, без прихованих витрат, без реклами.</p>
+      </details>
+      <details>
+        <summary>Чи працює застосунок без інтернету?</summary>
+        <p>Так, повністю. Усі дані зберігаються локально на телефоні — в дорозі з'єднання не потрібне.</p>
+      </details>
+      <details>
+        <summary>Мої дані кудись завантажуються?</summary>
+        <p>Ні. Ваші рейси, час і базові дані лишаються виключно на пристрої. Нема акаунта користувача й сервера.</p>
+      </details>
+      <details>
+        <summary>Чи замінює застосунок тахограф?</summary>
+        <p>Ні — TruckDaybook не замінює обов'язкові законом записи. Тахограф документує автомобіль, TruckDaybook документує вас як водія: водіння, роботу, чергування й перерви як особистий доказ — включно з часом, якого тахограф не бачить.</p>
+      </details>
+      <details>
+        <summary>Як застосунок розпізнає рейси без підключення до тахографа?</summary>
+        <p>Автоматично за GPS — вручну нічого фіксувати не треба. Коли ви рушаєте, застосунок сам про себе нагадує (сповіщення + віконце-підказка); достатньо дотику «Почати водіння». Зупинки на світлофорах і короткі затори рейс не переривають — навмисно: тахограф перемикається за хвилину, а ваш робочий день відчувається інакше. Короткі поїздки територією чи без GPS фіксуєте дотиком. TruckDaybook — свідомо не посекундний запис тахографа, а цифровий журнал із контролем часу водіння.</p>
+      </details>
+      <details>
+        <summary>Моя картка водія й так зберігає час — навіщо застосунок?</summary>
+        <p>Картка водія містить лише часи водіння тахографа. Чого в ній нема: вашого повного робочого часу із завантаженням/розвантаженням, чергуванням та іншими активностями. TruckDaybook формує з цього табелі, денні/тижневі/місячні звіти в PDF, огляд добових і відпустки та картину ваших часів водіння й відпочинку — корисно під час розрахунку зарплати, перевірки чи спору.</p>
+      </details>
+      <details>
+        <summary>Застосунок перевіряє й мою зарплату?</summary>
+        <p>Так. У Базові дані → Місячні значення вносите оподатковувану суму брутто з розрахунку — застосунок одразу рахує вашу фактичну погодинну ставку. Залежно від країни роботодавця перевіряється законний мінімум (напр. Німеччина з історично правильною ставкою місяця) або колективний договір (напр. австрійський KV експедиції, нідерландська CAO, французька CCN transports routiers) — загалом <b>16 країн роботодавця</b> з власними надбавками, історією мінімальної зарплати, святами, добовими та відпускними. Табель показує також цільовий розрахунок: що ваш лист мінімально мусив містити за зафіксованими годинами — з розбивкою понаднормових і нестачею в євро. Спрощена перевірка вірогідності, не розрахунок зарплати — але сильний інструмент для контролю розрахункового листа.</p>
+      </details>
+      <details>
+        <summary>Як зчитати картку водія в застосунку?</summary>
+        <p>Три шляхи — залежно від того, що у вас є: найпростіше імпортувати <b>.ddd-файл</b> (напр. зі зчитувального пристрою в майстерні — безкоштовно). Напряму з телефона працює будь-який <b>USB-кардрідер</b> (стандарт CCID, від ~15 €) плюс OTG-перехідник — або бездротово <b>Bluetooth-рідером</b> на кшталт Feitian bR301BLE (~70 €). Увага: Feitian bR500 — суто NFC-рідер і картку водія (контактну чип-карту) не читає. З даних картки застосунок показує можливі порушення — кожне з причиною — і звіряє картку з журналом через PDF.</p>
+      </details>
+      <details>
+        <summary>Чи може застосунок допомогти мені спілкуватися під час перевірки за кордоном?</summary>
+        <p>Так. Вбудований <b>перекладач</b> перекладає вживу між вашою мовою та ще 15 — повністю офлайн на пристрої. Ви говорите, коротко перевіряєте розпізнаний текст (альтернативи тапаються) і вмикаєте озвучку перекладу; рядок зворотного перекладу показує, як фразу зрозуміла друга сторона. Для типових ситуацій є <b>розмовник</b> із понад 500 готовими фразами — включно з офіційним збірником питань і відповідей, яким користуються самі європейські контрольні органи (ECR): реєстрація на воротах, навантаження/розвантаження, дорожній контроль, небезпечні вантажі, тахограф, поломка, паливо/платні дороги.</p>
+      </details>
+      <details>
+        <summary>Чи є застосунок для iOS?</summary>
+        <p>Наразі ми розробляємо під Android. Версія для iOS запланована — якщо хочете тестувати на iPhone, напишіть на <a href="mailto:info@truckdaybook.de">info@truckdaybook.de</a>, ми повідомимо, коли почнеться раунд тестування iOS. А поки застосунок можна спробувати в браузері — див. <a href="#demo">Інтерактивний перегляд</a> вище.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" class="section section-light">
+    <span class="kicker">Контакт і підтримка</span>
+    <h2>Прямий <span class="accent">зв'язок із нами</span></h2>
+    <p class="section-sub">Питання, побажання чи проблеми? Просто напишіть нам — ми читаємо кожного листа й відповідаємо особисто.</p>
+    <div class="tester-cta">
+      <h3>TruckDaybook <span class="accent">Підтримка</span></h3>
+      <p>Напряму від розробника — від водія водію:</p>
+      <div class="tester-steps">
+        <a href="mailto:info@truckdaybook.de?subject=%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%BD%D1%8F%20TruckDaybook" class="btn">✉️ info@truckdaybook.de</a>
+      </div>
+      <p class="hint">Спільноту водіїв ви знайдете прямо в застосунку.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="impressum.html">Вихідні дані (DE)</a>
+      <a href="datenschutz.html">Конфіденційність (DE)</a>
+      <a href="mailto:info@truckdaybook.de">Контакт</a>
+    </div>
+    <p class="copyright">© 2026 TruckDaybook. Усі права захищені.</p>
+  </footer>
+</body>
+</html>

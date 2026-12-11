@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ro" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruckDaybook – Jurnalul de drum digital pentru șoferii de TIR. Înregistrezi conducere, muncă, disponibilitate și pauze cu o singură atingere. Citești cartela șoferului (.ddd, cititor USB sau Bluetooth), verifici abaterile cu motive – complet offline și gratuit pe Google Play.">
+  <title>TruckDaybook | Jurnalul de drum digital pentru șoferii de TIR</title>
+  <link rel="icon" type="image/png" href="truckdaybook-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
+    localStorage.setItem('td-lang', 'ro');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="truckdaybook_logo.png" alt="TruckDaybook Logo" class="brand-logo">
+        <span class="brand-name">Truck<span class="accent">Daybook</span></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#funktionen">Funcții</a>
+        <a href="#screenshots">Cum arată</a>
+        <a href="#ziele">Obiective</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community">Contact</a>
+        <a href="mailto:info@truckdaybook.de">Contact</a>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en">English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl">Nederlands</option><option value="pl.html" data-lang="pl">Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk">Українська</option><option value="ro.html" data-lang="ro" selected>Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu">Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv">Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
+      </nav>
+      <a href="#download" class="btn btn-sm">Începe acum</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="kicker">Jurnalul de drum digital pentru șoferii de TIR</span>
+        <h1>Cursele tale.<br>Daybook-ul <span class="accent">tău.</span></h1>
+        <p class="hero-sub">Conducere, muncă, disponibilitate, pauză – o atingere în loc de hârțoage. GPS-ul recunoaște cursele automat, exporți rapoarte PDF – totul complet offline pe telefon.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn" target="_blank" rel="noopener">Descarcă din Google Play</a>
+          <a href="#demo" class="btn btn-outline">Testează live</a>
+        </div>
+        <ul class="hero-badges">
+          <li>∞ Gratuit pentru totdeauna</li>
+          <li>🔒 Datele rămân în telefon</li>
+          <li>📱 Funcționează offline</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="hero-truck.png" alt="TIR la apus cu aplicația TruckDaybook pe un smartphone">
+      </div>
+    </div>
+  </section>
+
+  <section id="ziele" class="section">
+    <span class="kicker">La ce folosește aplicația</span>
+    <h2>Obiectivele <span class="accent">noastre</span></h2>
+
+    <div class="ziel-lead">Să oferim șoferului de TIR un jurnal de drum digital cu care își <strong>controlează și dovedește singur</strong> timpii de conducere, muncă și odihnă — fără ca cineva să-l supravegheze. Aplicația este un instrument de control <strong>al șoferului pentru șofer</strong> — nu înlocuiește deliberat tahograful și nu este software de control pentru angajator.</div>
+
+    <div class="ziel-community">
+      <h3>Fiecare utilizator face parte din <span class="accent">comunitate</span></h3>
+      <p>TruckDaybook nu este construită de un concern pentru „piață“, ci de un șofer de TIR împreună cu cei care folosesc aplicația zilnic. Rapoartele de erori și dorințele din practică ajung prin comunitatea Telegram direct la dezvoltator — sunt discutate public, ca un răspuns să ajute pe toți — și ajung în următorul update.</p>
+      <p class="ziel-kurz">Pe scurt: utilizatorii nu sunt clienți, ci co-dezvoltatori.</p>
+    </div>
+
+    <div class="ziele-liste">
+      <div class="ziel">
+        <div class="ziel-nr">1</div>
+        <div><h4>Înregistrezi, nu tastezi</h4>
+          <p>Ziua de lucru, activitățile (conducere/muncă/disponibilitate/pauză), concediul/boala și evenimentele cu o atingere — cu recunoaștere automată a conducerii prin GPS, ca să nu uiți nicio schimbare.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">2</div>
+        <div><h4>Previi abaterile înainte să se întâmple</h4>
+          <p>Monitorizare live a timpilor de conducere și odihnă UE (Reg. 561/2006) cu avertismente — timp de conducere rămas, următoarea pauză, compensații. La volan doar esențialul, mare, fără distracții.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">3</div>
+        <div><h4>Înlocuiește hârtia, te scutește de muncă</h4>
+          <p>Rapoarte zilnice, săptămânale și lunare PDF, state de plată cu sporuri, diurne, scrisoare de trăsură (CMR), jurnal de combustibil, planificator de odihnă săptămânală — birotica șoferului într-o singură aplicație.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">4</div>
+        <div><h4>Onestitate față de cartela șoferului</h4>
+          <p>Citești cartela șoferului prin fișier .ddd, cititor USB sau Bluetooth și o compari cu propriul jurnal — cu analiză de abateri cu motive. Șoferul vede diferențele înaintea inspectorului.</p></div>
+      </div>
+    </div>
+
+    <div class="ziele-cols">
+      <div>
+        <h3>Ce susținem</h3>
+        <ul>
+          <li><b>Suveranitatea datelor:</b> toate datele rămân pe dispozitiv — fără cont, fără cloud, fără server</li>
+          <li><b>Offline-first:</b> funcționează complet fără rețea</li>
+          <li><b>Independent de angajator:</b> funcționează în orice vehicul, la orice firmă, fără hardware de firmă</li>
+          <li><b>Limba șoferului:</b> complet tradusă în 16 limbi (DE/EN/FR/NL/PL/ES/IT/RU/UK/RO/BG/HU/CS/LT/LV/ET)</li>
+          <li><b>Accesibilă:</b> gratuită, fără abonament — construită de un șofer de TIR pentru șoferi</li>
+        </ul>
+      </div>
+      <div class="anti">
+        <h3>Ce aplicația NU vrea în mod deliberat</h3>
+        <ul>
+          <li>Fără înlocuitor de tahograf / fără evidență legală</li>
+          <li>Fără panou pentru angajator / fără monitorizare de la distanță a șoferilor</li>
+          <li>Fără sistem de conturi, fără backend, fără monetizarea datelor</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen" class="section">
+    <span class="kicker">Tot ce e important într-o aplicație</span>
+    <h2>Făcută pentru <span class="accent">viața de zi cu zi din TIR</span></h2>
+    <p class="section-sub">Dezvoltată de șoferi pentru șoferi – nu software de birou, ci unealtă pentru drum.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="fahren_dark.png" alt="" class="card-icon">
+        <h3>Curse</h3>
+        <p>Recunoaștere automată a conducerii prin GPS, citiri tahograf și kilometraj, rute salvate.</p>
+      </div>
+      <div class="card">
+        <img src="arbeiten_wrench_dark.png" alt="" class="card-icon">
+        <h3>Timpi de muncă</h3>
+        <p>Pornești și închei ziua de lucru, înregistrezi conducere, muncă, disponibilitate și pauze cu o atingere.</p>
+      </div>
+      <div class="card">
+        <img src="abfahrtskontrolle_clipboard_check_dark.png" alt="" class="card-icon">
+        <h3>Evenimente</h3>
+        <p>Notezi traversarea frontierei, feribot/tren, încărcare, timp de așteptare și altele — cu țară și kilometraj, ca pe tahograf.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Bandă săptămânală</h3>
+        <p>Săptămâna ta ca bandă grafică în stil de tahograf — toate activitățile dintr-o privire.</p>
+      </div>
+      <div class="card">
+        <img src="berichte_file_lines_dark.png" alt="" class="card-icon">
+        <h3>Rapoarte</h3>
+        <p>Rapoarte de tură, lunare și UE direct din datele tale — de partajat sau tipărit ca PDF.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Verificare salariu</h3>
+        <p>Introduci valorile lunare din fluturaș — aplicația cunoaște salariul minim și convențiile din 16 țări angajatoare (printre care DE, AT, PL, NL, FR, CZ, HU, RO, LT) și calculează dreptul tău minim din timpii de conducere.</p>
+      </div>
+      <div class="card">
+        <img src="bereitschaft_clock_dark.png" alt="" class="card-icon">
+        <h3>Conducere și odihnă</h3>
+        <p>Timp de conducere rămas, perioade de odihnă și muncă de noapte — cu indicații privind odihna compensatorie.</p>
+      </div>
+      <div class="card">
+        <img src="dashboard_house_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Date de bază și termene</h3>
+        <p>Șoferul și vehiculul se creează o singură dată — cu memento-uri pentru termenele de cartelă, tahograf și ITP.</p>
+      </div>
+      <div class="card">
+        <img src="pause_mug_hot_dark.png" alt="" class="card-icon">
+        <h3>Backup local</h3>
+        <p>Backup criptat direct pe dispozitiv – pentru schimbarea telefonului, complet fără cloud.</p>
+      </div>
+      <div class="card">
+        <img src="auswertung_chart_column_dark.png" alt="" class="card-icon">
+        <h3>Cartela șoferului și abateri</h3>
+        <p>Citirea cartelei prin .ddd, cititor USB (OTG) sau Bluetooth. Abaterile sunt afișate cu motive, iar datele cartelei le compari cu jurnalul prin PDF.</p>
+      </div>
+      <div class="card">
+        <img src="mehr_ellipsis_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Interpret</h3>
+        <p>Traducător live în 16 limbi pentru rampă, vamă și controale: vorbești, verifici pe scurt, lași să citească cu voce tare – complet offline. Cu ghid de conversație: peste 500 de fraze oficiale de control (ECR) gata traduse.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section section-dark">
+    <span class="kicker">Cum arată în realitate</span>
+    <h2>Screenshot-uri reale, <span class="accent">fără gândac</span></h2>
+    <p class="section-sub">Direct din TruckDaybook Basis – asta vei vedea și pe telefonul tău.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="screen-start.png" alt="Tab-ul Start din TruckDaybook cu controlul zilei de lucru, activități și plăcuțe de timp de conducere">
+        <figcaption>Start – pornești ziua, alegi activitatea, ai grijă de odihne.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-tag.png" alt="Tab-ul Zi cu unelte zilnice și desfășurarea zilei">
+        <figcaption>Zi – unelte, note și desfășurarea zilei.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-alles.png" alt="Tab-ul Tot cu funcții suplimentare ca planificatorul de combustibil și schimbarea vehiculului">
+        <figcaption>Tot – funcții suplimentare, de la combustibil la schimbarea vehiculului.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <blockquote>„Mai mult timp pentru ce contează cu adevărat – drumul.“</blockquote>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <span class="trust-icon">∞</span>
+          <h3>Gratuit pentru totdeauna</h3>
+          <p>Fără abonament, fără costuri ascunse, fără reclame – TruckDaybook rămâne gratuit.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🔒</span>
+          <h3>Datele tale rămân la tine</h3>
+          <p>Totul e salvat local pe telefon – fără cont de utilizator.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🚛</span>
+          <h3>De la șoferi pentru șoferi</h3>
+          <p>Dezvoltată din practică – construită de șoferi, îmbunătățită prin feedback de la profesioniști reali.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-light">
+    <span class="kicker">Gratuit pentru Android</span>
+    <h2>Acum în <span class="accent">Google Play Store</span></h2>
+    <p>TruckDaybook Basis este lansată oficial – descarc-o gratuit și pornește.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn-download" target="_blank" rel="noopener">🚛 Descarcă din Google Play <small>Android · Play Store</small></a>
+
+    <p class="notify">Întrebări despre aplicație?
+      <a href="mailto:info@truckdaybook.de?subject=Întrebare%20TruckDaybook" class="btn btn-notify">✉ Scrie-ne</a>
+    </p>
+  </section>
+
+  <section id="demo" class="section section-dark demo">
+    <span class="kicker">Previzualizare interactivă</span>
+    <h2>Testează aplicația <span class="accent">live</span></h2>
+    <p class="section-sub">Încearcă TruckDaybook Basis direct în browser – fără descărcare și înregistrare. (Demo momentan în germană.)</p>
+    <div class="demo-frame">
+      <iframe src="app.html" title="TruckDaybook Basis – demo live" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <span class="kicker">Întrebări frecvente</span>
+    <h2>Bine de <span class="accent">știut</span></h2>
+    <div class="faq-list">
+      <details>
+        <summary>Costă ceva TruckDaybook?</summary>
+        <p>Nu – gratuit pentru totdeauna. Fără abonament, fără costuri ascunse, fără reclame.</p>
+      </details>
+      <details>
+        <summary>Funcționează aplicația fără internet?</summary>
+        <p>Da, complet. Toate datele se salvează local pe telefon – pe drum nu ai nevoie de conexiune.</p>
+      </details>
+      <details>
+        <summary>Se încarcă datele mele undeva?</summary>
+        <p>Nu. Cursele, timpii și datele de bază rămân exclusiv pe dispozitivul tău. Nu există cont de utilizator și nici server.</p>
+      </details>
+      <details>
+        <summary>Înlocuiește aplicația tahograful?</summary>
+        <p>Nu – TruckDaybook nu înlocuiește înregistrările cerute de lege. Tahograful documentează vehiculul, TruckDaybook te documentează pe tine ca șofer: conducere, muncă, disponibilitate și pauză ca probă personală – inclusiv timpii pe care tahograful nu-i vede.</p>
+      </details>
+      <details>
+        <summary>Cum recunoaște aplicația cursele fără conexiune la tahograf?</summary>
+        <p>Automat prin GPS – nu trebuie să înregistrezi nimic manual. Când pornești, aplicația se anunță singură (notificare + fereastră-sugestie); e suficientă o atingere pe „Pornește conducerea“. Opririle la semafor și ambuteiajele scurte nu întrerup cursa – deliberat, pentru că tahograful comută după un minut, dar ziua ta de lucru se simte altfel. Cursele scurte în curtea firmei sau fără GPS le înregistrezi cu o atingere. TruckDaybook nu este deliberat o înregistrare de tahograf la secundă, ci un jurnal de drum digital cu control al timpilor de conducere.</p>
+      </details>
+      <details>
+        <summary>Cartela mea de șofer salvează deja timpii – la ce bun aplicația?</summary>
+        <p>Cartela șoferului conține doar timpii de conducere ai tahografului. Ce nu conține: programul tău complet cu încărcare/descărcare, disponibilitate și alte activități. TruckDaybook produce de aici state de plată, rapoarte zilnice/săptămânale/lunare ca PDF, sinteză de diurne și concediu și imaginea timpilor tăi de conducere și odihnă – util la salarii, controale sau dispute.</p>
+      </details>
+      <details>
+        <summary>Verifică aplicația și salariul meu?</summary>
+        <p>Da. În Date de bază → Valori lunare introduci brutul fiscal din fluturaș – aplicația îți calculează imediat tariful orar efectiv. În funcție de țara angajatorului verifică salariul minim legal (de ex. Germania cu cota corectă istoric a lunii) sau convenția colectivă (de ex. KV austriac, CAO olandeză, CCN transports routiers în Franța) – în total <b>16 țări angajatoare</b>, fiecare cu sporuri, istoric de salariu minim, sărbători, diurne și concedii proprii. Statul de plată arată și un calcul țintă: ce trebuia să conțină minim fluturașul tău din orele înregistrate – cu defalcarea orelor suplimentare și deficitul în euro. O verificare de plauzibilitate simplificată, nu o salarizare – dar un instrument puternic de verificare a fluturașului.</p>
+      </details>
+      <details>
+        <summary>Cum citesc cartela șoferului cu aplicația?</summary>
+        <p>Trei căi, în funcție de ce ai: cel mai simplu imporți <b>fișierul .ddd</b> (de ex. de la aparatul de citire din service – gratuit). Direct pe telefon funcționează cu orice <b>cititor de carduri USB</b> (standard CCID, de la ~15 €) plus adaptor OTG – sau wireless cu un <b>cititor Bluetooth</b> ca Feitian bR301BLE (~70 €). Atenție: Feitian bR500 e un cititor NFC pur și nu poate citi cartela șoferului (cartelă cu contact). Din datele cartelei aplicația arată posibile abateri – fiecare cu motiv – și compară cartela cu jurnalul prin PDF.</p>
+      </details>
+      <details>
+        <summary>Mă poate ajuta aplicația să comunic la un control în străinătate?</summary>
+        <p>Da. <b>Interpretul</b> integrat traduce live între limba ta și alte 15 – complet offline pe dispozitiv. Vorbești, verifici pe scurt textul recunoscut (alternativele se ating) și lași traducerea să fie citită; o linie de retro-traducere arată cum a înțeles cealaltă parte fraza. Pentru situațiile tipice există un <b>ghid de conversație</b> cu peste 500 de fraze-tip traduse – inclusiv colecția oficială de întrebări și răspunsuri pe care o folosesc chiar organele de control europene (ECR): înregistrare la poartă, încărcare/descărcare, control rutier, mărfuri periculoase, tahograf, pană, combustibil/taxe de drum.</p>
+      </details>
+      <details>
+        <summary>Există aplicația și pentru iOS?</summary>
+        <p>Momentan dezvoltăm pentru Android. O versiune iOS este planificată – dacă vrei să testezi pe iPhone, scrie la <a href="mailto:info@truckdaybook.de">info@truckdaybook.de</a> și te anunțăm când începe runda de teste iOS. Până atunci poți proba aplicația și în browser – vezi <a href="#demo">Previzualizare interactivă</a> mai sus.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" class="section section-light">
+    <span class="kicker">Contact și suport</span>
+    <h2>Legătura <span class="accent">directă cu noi</span></h2>
+    <p class="section-sub">Întrebări, sugestii sau probleme? Pur și simplu scrie-ne – citim fiecare mail și răspundem personal.</p>
+    <div class="tester-cta">
+      <h3>TruckDaybook <span class="accent">Suport</span></h3>
+      <p>Direct de la dezvoltator – de la șofer la șofer:</p>
+      <div class="tester-steps">
+        <a href="mailto:info@truckdaybook.de?subject=Întrebare%20TruckDaybook" class="btn">✉️ info@truckdaybook.de</a>
+      </div>
+      <p class="hint">Comunitatea șoferilor o găsești direct în aplicație.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="impressum.html">Date editor (DE)</a>
+      <a href="datenschutz.html">Confidențialitate (DE)</a>
+      <a href="mailto:info@truckdaybook.de">Contact</a>
+    </div>
+    <p class="copyright">© 2026 TruckDaybook. Toate drepturile rezervate.</p>
+  </footer>
+</body>
+</html>

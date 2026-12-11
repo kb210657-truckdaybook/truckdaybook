@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pl" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruckDaybook – Cyfrowy dziennik dla kierowców ciężarówek. Rejestruj jazdę, pracę, dyspozycyjność i przerwy jednym dotknięciem. Odczytaj kartę kierowcy (.ddd, czytnik USB lub Bluetooth), sprawdź naruszenia z uzasadnieniem – w pełni offline i za darmo w Google Play.">
+  <title>TruckDaybook | Cyfrowy dziennik dla kierowców ciężarówek</title>
+  <link rel="icon" type="image/png" href="truckdaybook-logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Wer diese Seite aufruft, will diese Sprache: merken, nie weiterleiten
+    localStorage.setItem('td-lang', 'pl');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <img src="truckdaybook_logo.png" alt="TruckDaybook Logo" class="brand-logo">
+        <span class="brand-name">Truck<span class="accent">Daybook</span></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#funktionen">Funkcje</a>
+        <a href="#screenshots">Jak to wygląda</a>
+        <a href="#ziele">Cele</a>
+        <a href="#faq">FAQ</a>
+        <a href="#community">Kontakt</a>
+        <a href="mailto:info@truckdaybook.de">Kontakt</a>
+        <select class="lang-select" onchange="localStorage.setItem('td-lang',this.options[this.selectedIndex].dataset.lang);location.href=this.value" aria-label="Language"><option value="index.html" data-lang="de">Deutsch</option><option value="en.html" data-lang="en">English</option><option value="fr.html" data-lang="fr">Français</option><option value="nl.html" data-lang="nl">Nederlands</option><option value="pl.html" data-lang="pl" selected>Polski</option><option value="es.html" data-lang="es">Español</option><option value="it.html" data-lang="it">Italiano</option><option value="ru.html" data-lang="ru">Русский</option><option value="uk.html" data-lang="uk">Українська</option><option value="ro.html" data-lang="ro">Română</option><option value="bg.html" data-lang="bg">Български</option><option value="hu.html" data-lang="hu">Magyar</option><option value="cs.html" data-lang="cs">Čeština</option><option value="lt.html" data-lang="lt">Lietuvių</option><option value="lv.html" data-lang="lv">Latviešu</option><option value="et.html" data-lang="et">Eesti</option></select>
+      </nav>
+      <a href="#download" class="btn btn-sm">Zacznij teraz</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="kicker">Cyfrowy dziennik dla kierowców ciężarówek</span>
+        <h1>Twoje trasy.<br>Twój <span class="accent">Daybook.</span></h1>
+        <p class="hero-sub">Jazda, praca, dyspozycyjność, przerwa – jedno dotknięcie zamiast papierologii. GPS rozpoznaje trasy automatycznie, raporty eksportujesz jako PDF – wszystko całkowicie offline na telefonie.</p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn" target="_blank" rel="noopener">Pobierz z Google Play</a>
+          <a href="#demo" class="btn btn-outline">Testuj na żywo</a>
+        </div>
+        <ul class="hero-badges">
+          <li>∞ Za darmo na zawsze</li>
+          <li>🔒 Dane zostają w telefonie</li>
+          <li>📱 Działa offline</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="hero-truck.png" alt="Ciężarówka o zachodzie słońca z aplikacją TruckDaybook na smartfonie">
+      </div>
+    </div>
+  </section>
+
+  <section id="ziele" class="section">
+    <span class="kicker">Po co jest ta aplikacja</span>
+    <h2>Nasze <span class="accent">cele</span></h2>
+
+    <div class="ziel-lead">Dać kierowcy ciężarówki cyfrowy dziennik, którym <strong>sam kontroluje i udowadnia</strong> swoje czasy jazdy, pracy i odpoczynku — bez nadzoru ze strony kogokolwiek. Aplikacja jest narzędziem kontroli <strong>kierowcy dla kierowcy</strong> — celowo nie zastępuje tachografu i nie jest oprogramowaniem kontrolnym dla pracodawcy.</div>
+
+    <div class="ziel-community">
+      <h3>Każdy użytkownik jest częścią <span class="accent">społeczności</span></h3>
+      <p>TruckDaybook nie jest budowany przez koncern dla „rynku”, lecz przez kierowcę TIR razem z tymi, którzy używają aplikacji na co dzień. Zgłoszenia błędów i życzenia z praktyki trafiają przez społeczność Telegram bezpośrednio do dewelopera — są omawiane publicznie, by jedna odpowiedź pomagała wszystkim — i lądują w kolejnej aktualizacji.</p>
+      <p class="ziel-kurz">Krótko: użytkownicy to nie klienci, lecz współtwórcy.</p>
+    </div>
+
+    <div class="ziele-liste">
+      <div class="ziel">
+        <div class="ziel-nr">1</div>
+        <div><h4>Rejestruj, nie wpisuj</h4>
+          <p>Dzień pracy, aktywności (jazda/praca/dyspozycyjność/przerwa), urlop/choroba i zdarzenia rejestruj jednym dotknięciem — z automatycznym rozpoznawaniem jazdy przez GPS, by niczego nie zapomnieć.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">2</div>
+        <div><h4>Zapobiegaj naruszeniom, zanim się wydarzą</h4>
+          <p>Monitorowanie na żywo unijnych czasów jazdy i odpoczynku (rozporządzenie 561/2006) z ostrzeżeniami — pozostały czas jazdy, następna przerwa, kompensacje. Podczas jazdy pokazuje tylko najważniejsze, duże i bez rozpraszania.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">3</div>
+        <div><h4>Zastąp papier, odciąż pracę</h4>
+          <p>Raporty dzienne, tygodniowe i miesięczne jako PDF, ewidencje godzin z dodatkami, diety, list przewozowy (CMR), dziennik tankowania, planer odpoczynku weekendowego — biuro kierowcy w jednej aplikacji.</p></div>
+      </div>
+      <div class="ziel">
+        <div class="ziel-nr">4</div>
+        <div><h4>Uczciwość wobec karty kierowcy</h4>
+          <p>Odczytaj kartę kierowcy przez plik .ddd, czytnik USB lub Bluetooth i porównaj z własnym dziennikiem — z analizą naruszeń z uzasadnieniem. Kierowca widzi rozbieżności, zanim zobaczy je kontroler.</p></div>
+      </div>
+    </div>
+
+    <div class="ziele-cols">
+      <div>
+        <h3>Za tym stoimy</h3>
+        <ul>
+          <li><b>Suwerenność danych:</b> wszystkie dane zostają na urządzeniu — bez konta, bez chmury, bez serwera</li>
+          <li><b>Offline-first:</b> działa całkowicie bez sieci</li>
+          <li><b>Niezależność od pracodawcy:</b> działa w każdym pojeździe, w każdej firmie, bez sprzętu firmowego</li>
+          <li><b>Język kierowcy:</b> w pełni przetłumaczona na 16 języków (DE/EN/FR/NL/PL/ES/IT/RU/UK/RO/BG/HU/CS/LT/LV/ET)</li>
+          <li><b>Niski próg:</b> za darmo, bez abonamentu — zbudowana przez kierowcę TIR dla kierowców</li>
+        </ul>
+      </div>
+      <div class="anti">
+        <h3>Czego aplikacja świadomie NIE chce</h3>
+        <ul>
+          <li>Brak zamiennika tachografu / brak rejestracji ustawowej</li>
+          <li>Brak panelu pracodawcy / brak zdalnego nadzoru kierowców</li>
+          <li>Brak systemu kont, brak backendu, brak monetyzacji danych</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="funktionen" class="section">
+    <span class="kicker">Wszystko ważne w jednej aplikacji</span>
+    <h2>Stworzona na <span class="accent">codzienność w TIRze</span></h2>
+    <p class="section-sub">Opracowana przez kierowców dla kierowców – nie oprogramowanie biurowe, lecz narzędzie na drogę.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="fahren_dark.png" alt="" class="card-icon">
+        <h3>Trasy</h3>
+        <p>Automatyczne rozpoznawanie jazdy przez GPS, odczyty tachometru i licznika, zapisane trasy.</p>
+      </div>
+      <div class="card">
+        <img src="arbeiten_wrench_dark.png" alt="" class="card-icon">
+        <h3>Czasy pracy</h3>
+        <p>Rozpoczynanie i kończenie dnia pracy, rejestrowanie jazdy, pracy, dyspozycyjności i przerw jednym dotknięciem.</p>
+      </div>
+      <div class="card">
+        <img src="abfahrtskontrolle_clipboard_check_dark.png" alt="" class="card-icon">
+        <h3>Zdarzenia</h3>
+        <p>Rejestruj przekroczenie granicy, prom/pociąg, załadunek, czas oczekiwania i inne — z krajem i licznikiem, jak na tachografie.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Taśma tygodniowa</h3>
+        <p>Twój tydzień jako taśma wykresowa w stylu tachografu — wszystkie aktywności na pierwszy rzut oka.</p>
+      </div>
+      <div class="card">
+        <img src="berichte_file_lines_dark.png" alt="" class="card-icon">
+        <h3>Raporty</h3>
+        <p>Raporty zmianowe, miesięczne i UE prosto z Twoich danych — do udostępnienia lub druku jako PDF.</p>
+      </div>
+      <div class="card">
+        <img src="erfassung_clipboard_list_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Kontrola płacy</h3>
+        <p>Wpisz wartości miesięczne z paski — aplikacja zna płacę minimalną i układy w 16 krajach pracodawcy (m.in. DE, AT, PL, NL, FR, CZ, HU, RO, LT) i przelicza minimalne roszczenie z czasów jazdy.</p>
+      </div>
+      <div class="card">
+        <img src="bereitschaft_clock_dark.png" alt="" class="card-icon">
+        <h3>Jazda i odpoczynek</h3>
+        <p>Pozostały czas jazdy, okresy odpoczynku i praca nocna — z wskazówkami o odpoczynku wyrównawczym.</p>
+      </div>
+      <div class="card">
+        <img src="dashboard_house_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Dane i terminy</h3>
+        <p>Kierowcę i pojazd zakładasz raz — z przypomnieniami o terminach karty, tachografu i przeglądu.</p>
+      </div>
+      <div class="card">
+        <img src="pause_mug_hot_dark.png" alt="" class="card-icon">
+        <h3>Lokalna kopia</h3>
+        <p>Szyfrowana kopia zapasowa wprost na urządzeniu – na zmianę telefonu, zupełnie bez chmury.</p>
+      </div>
+      <div class="card">
+        <img src="auswertung_chart_column_dark.png" alt="" class="card-icon">
+        <h3>Karta kierowcy i naruszenia</h3>
+        <p>Odczyt karty przez plik .ddd, czytnik kart USB (OTG) lub Bluetooth. Naruszenia pokazywane są z uzasadnieniem, a dane karty porównasz z dziennikiem przez PDF.</p>
+      </div>
+      <div class="card">
+        <img src="mehr_ellipsis_white.png" alt="" class="card-icon card-icon-dark">
+        <h3>Tłumacz</h3>
+        <p>Tłumacz na żywo w 16 językach na rampę, cel i kontrolę: mów, krótko sprawdź, daj odczytać na głos – całkowicie offline. Ze słownikiem fraz: ponad 500 urzędowych zwrotów kontrolnych (ECR) gotowych przetłumaczonych.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section section-dark">
+    <span class="kicker">Jak to naprawdę wygląda</span>
+    <h2>Prawdziwe screenshoty, <span class="accent">bez retuszu</span></h2>
+    <p class="section-sub">Prosto z TruckDaybook Basis – to samo zobaczysz na swoim telefonie.</p>
+    <div class="shots">
+      <figure class="shot">
+        <img src="screen-start.png" alt="Zakładka Start TruckDaybook ze sterowaniem dniem pracy, aktywnościami i kafelkami czasu jazdy">
+        <figcaption>Start – rozpocznij dzień, wybierz aktywność, miej oko na odpoczynek.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-tag.png" alt="Zakładka Dzień z codziennymi narzędziami i przebiegiem dnia">
+        <figcaption>Dzień – narzędzia, notatki i przebieg dnia.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="screen-alles.png" alt="Zakładka Wszystko z funkcjami dodatkowymi jak planer tankowania i zmiana pojazdu">
+        <figcaption>Wszystko – funkcje dodatkowe od tankowania po zmianę pojazdu.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <blockquote>„Więcej czasu na to, co naprawdę się liczy – droga.”</blockquote>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <span class="trust-icon">∞</span>
+          <h3>Za darmo na zawsze</h3>
+          <p>Bez abonamentu, bez ukrytych kosztów, bez reklam – TruckDaybook pozostaje darmowy.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🔒</span>
+          <h3>Twoje dane zostają u Ciebie</h3>
+          <p>Wszystko zapisywane lokalnie w telefonie – bez konta użytkownika.</p>
+        </div>
+        <div class="trust-card">
+          <span class="trust-icon">🚛</span>
+          <h3>Od kierowców dla kierowców</h3>
+          <p>Opracowane z praktyki – budowane przez kierowców, ulepszane przez feedback prawdziwych zawodowych kierowców.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-light">
+    <span class="kicker">Za darmo na Androida</span>
+    <h2>Już w <span class="accent">Google Play Store</span></h2>
+    <p>TruckDaybook Basis jest oficjalnie wydany – pobierz za darmo i jedź.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.truckdaybook.basis" class="btn-download" target="_blank" rel="noopener">🚛 Pobierz z Google Play <small>Android · Play Store</small></a>
+
+    <p class="notify">Pytania o aplikację?
+      <a href="mailto:info@truckdaybook.de?subject=Zapytanie%20TruckDaybook" class="btn btn-notify">✉ Napisz do nas</a>
+    </p>
+  </section>
+
+  <section id="demo" class="section section-dark demo">
+    <span class="kicker">Interaktywny podgląd</span>
+    <h2>Testuj aplikację <span class="accent">na żywo</span></h2>
+    <p class="section-sub">Wypróbuj TruckDaybook Basis wprost w przeglądarce – bez pobierania i rejestracji. (Demo obecnie po niemiecku.)</p>
+    <div class="demo-frame">
+      <iframe src="app.html" title="TruckDaybook Basis – demo na żywo" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <span class="kicker">Częste pytania</span>
+    <h2>Warto <span class="accent">wiedzieć</span></h2>
+    <div class="faq-list">
+      <details>
+        <summary>Czy TruckDaybook coś kosztuje?</summary>
+        <p>Nie – za darmo na zawsze. Bez abonamentu, bez ukrytych kosztów, bez reklam.</p>
+      </details>
+      <details>
+        <summary>Czy aplikacja działa bez internetu?</summary>
+        <p>Tak, całkowicie. Wszystkie dane zapisywane są lokalnie w telefonie – w trasie nie potrzebujesz połączenia.</p>
+      </details>
+      <details>
+        <summary>Czy moje dane są gdzieś wysyłane?</summary>
+        <p>Nie. Twoje trasy, czasy i dane podstawowe zostają wyłącznie na urządzeniu. Nie ma konta użytkownika ani serwera.</p>
+      </details>
+      <details>
+        <summary>Czy aplikacja zastępuje tachograf?</summary>
+        <p>Nie – TruckDaybook nie zastępuje wymaganych prawnie zapisów. Tachograf dokumentuje pojazd, TruckDaybook dokumentuje Ciebie jako kierowcę: czas jazdy, pracy, dyspozycyjność i przerwę jako osobisty dowód – włącznie z czasami, których tacho nie widzi.</p>
+      </details>
+      <details>
+        <summary>Jak aplikacja rozpoznaje jazdę bez połączenia z tachografem?</summary>
+        <p>Automatycznie przez GPS – nic nie musisz zapisywać ręcznie. Gdy ruszasz, aplikacja sama się zgłasza (powiadomienie + okienko); wystarczy dotknięcie „Rozpocznij jazdę”. Postoje na światłach i krótkie korki nie przerywają jazdy – celowo, bo tachograf przełącza się po minucie, a Twój dzień pracy czuje się inaczej. Krótkie jazdy po terenie firmy lub bez GPS rejestrujesz dotknięciem. TruckDaybook to świadomie nie sekundowo-dokładny zapis tachografu, lecz cyfrowy dziennik z kontrolą czasu jazdy.</p>
+      </details>
+      <details>
+        <summary>Moja karta kierowcy już zapisuje czasy – po co aplikacja?</summary>
+        <p>Karta kierowcy zawiera tylko czasy jazdy z tachografu. Czego nie zawiera: Twojego pełnego czasu pracy z za-/rozładunkiem, dyspozycyjnością i innymi aktywnościami. TruckDaybook tworzy z tego ewidencje godzin, raporty dzienne/tygodniowe/miesięczne jako PDF, przegląd diet i urlopu oraz podgląd czasów jazdy i odpoczynku – przydatne przy rozliczeniu, kontroli lub sporze.</p>
+      </details>
+      <details>
+        <summary>Czy aplikacja sprawdza też moją pensję?</summary>
+        <p>Tak. W Dane podstawowe → Wartości miesięczne wpisujesz brutto podatkowe z paski – aplikacja od razu liczy efektywną stawkę godzinową. Zależnie od kraju pracodawcy sprawdza ustawową płacę minimalną (np. Niemcy z historycznie właściwą stawką miesiąca) lub układ zbiorowy (np. austriacki KV spedycji, holenderska CAO, francuska CCN transports routiers) – łącznie <b>16 krajów pracodawcy</b> z własnymi dodatkami, historią płacy minimalnej, świętami, dietami i urlopami. Ewidencja godzin pokazuje też rozliczenie docelowe: co paska powinna co najmniej zawierać z zapisanych godzin – z rozbiciem nadgodzin i brakiem w euro. Uproszczona kontrola zasadności, nie księgowość – ale mocne narzędzie do sprawdzania paski.</p>
+      </details>
+      <details>
+        <summary>Jak odczytać kartę kierowcy w aplikacji?</summary>
+        <p>Trzy drogi, zależnie od sprzętu: najprościej importujesz <b>plik .ddd</b> (np. z urządzenia odczytowego w warsztacie – za darmo). Wprost w telefonie z dowolnym <b>czytnikiem kart USB</b> (standard CCID, od ok. 15 €) plus przejściówka OTG – lub bezprzewodowo <b>czytnikiem Bluetooth</b> jak Feitian bR301BLE (ok. 70 €). Uwaga: Feitian bR500 to czysty czytnik NFC i nie odczyta karty kierowcy (karta chipowa stykowa). Z danych karty aplikacja pokazuje możliwe naruszenia – każde z uzasadnieniem – i porównuje kartę z dziennikiem przez PDF.</p>
+      </details>
+      <details>
+        <summary>Czy aplikacja pomoże mi rozmawiać podczas kontroli za granicą?</summary>
+        <p>Tak. Wbudowany <b>tłumacz</b> tłumaczy na żywo między Twoim językiem a 15 innymi – całkowicie offline na urządzeniu. Mówisz, krótko sprawdzasz rozpoznany tekst (alternatywy do dotknięcia) i puszczasz tłumaczenie głośno; linia tłumaczenia zwrotnego pokazuje, jak druga strona zrozumiała zdanie. Dla typowych sytuacji jest <b>słownik fraz</b> z ponad 500 gotowymi zwrotami – w tym urzędowa kolekcja pytań i odpowiedzi używana przez same europejskie organy kontroli (ECR): meldunek przy bramie, za-/rozładunek, kontrola drogowa, ADR, tachograf, awaria, paliwo/opłaty.</p>
+      </details>
+      <details>
+        <summary>Czy aplikacja jest też na iOS?</summary>
+        <p>Obecnie rozwijamy na Androida. Wersja iOS jest planowana – jeśli chcesz testować na iPhonie, napisz na <a href="mailto:info@truckdaybook.de">info@truckdaybook.de</a>, damy znać gdy ruszy runda testów iOS. Do tego czasu możesz wypróbować aplikację w przeglądarce – patrz <a href="#demo">Interaktywny podgląd</a> wyżej.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="community" class="section section-light">
+    <span class="kicker">Kontakt i wsparcie</span>
+    <h2>Bezpośrednia <span class="accent">linia do nas</span></h2>
+    <p class="section-sub">Pytania, sugestie czy problemy? Po prostu napisz – czytamy każdą wiadomość i odpowiadamy osobiście.</p>
+    <div class="tester-cta">
+      <h3>TruckDaybook <span class="accent">Wsparcie</span></h3>
+      <p>Prosto od dewelopera – od kierowcy do kierowcy:</p>
+      <div class="tester-steps">
+        <a href="mailto:info@truckdaybook.de?subject=Zapytanie%20TruckDaybook" class="btn">✉️ info@truckdaybook.de</a>
+      </div>
+      <p class="hint">Społeczność kierowców znajdziesz bezpośrednio w aplikacji.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="impressum.html">Impressum (DE)</a>
+      <a href="datenschutz.html">Prywatność (DE)</a>
+      <a href="mailto:info@truckdaybook.de">Kontakt</a>
+    </div>
+    <p class="copyright">© 2026 TruckDaybook. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>

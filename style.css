@@ -96,6 +96,20 @@ img { max-width: 100%; }
 
 .lang-switch a.active { color: var(--accent); }
 
+.lang-select {
+  background: transparent;
+  border: 1px solid #334155;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: inherit;
+  border-radius: 8px;
+  padding: 0.15rem 0.3rem;
+  cursor: pointer;
+}
+
+.lang-select option { color: #0f172a; }
+
 /* Buttons */
 .btn {
   display: inline-flex;
