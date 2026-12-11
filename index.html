@@ -8,10 +8,11 @@
   <link rel="icon" type="image/png" href="truckdaybook-logo.png">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Sprachwahl merken: nur beim ersten Besuch nach Browser-Sprache weiterleiten
+    // Sprachlogik: explizite EN-Wahl hat Vorrang; ohne Wahl -> nicht-de Browser auf EN
     (function () {
       var pick = localStorage.getItem('td-lang');
       if (pick === 'en') { location.replace('index.en.html'); return; }
+      localStorage.setItem('td-lang', 'de');
       if (!pick && !(navigator.language || '').toLowerCase().startsWith('de'))
         location.replace('index.en.html');
     })();

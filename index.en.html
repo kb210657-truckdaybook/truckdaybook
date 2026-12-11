@@ -8,11 +8,8 @@
   <link rel="icon" type="image/png" href="truckdaybook-logo.png">
   <link rel="stylesheet" href="style.css">
   <script>
-    // Sprachwahl merken: nur beim ersten Besuch nach Browser-Sprache weiterleiten
-    (function () {
-      var pick = localStorage.getItem('td-lang');
-      if (pick === 'de') location.replace('index.html');
-    })();
+    // Wer die EN-Seite aufruft, will Englisch: Wahl speichern, nie zurückleiten
+    localStorage.setItem('td-lang', 'en');
   </script>
 </head>
 <body>
